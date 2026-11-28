@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.19-0056",
+   "version": "1.2.20-0057",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.19/entracte-x86_64-1.2.19-0056.spk",
-   "size": 134072320,
-   "md5": "c6533ba4247a27eccb10d9718843fa3d",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.20/entracte-x86_64-1.2.20-0057.spk",
+   "size": 134082560,
+   "md5": "b68373dafd8b902d7fa7a0e6454c9a8e",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Langues sous le titre des vignettes : drapeaux audio et bulle ST FR, plus rien sur l'image hormis la note",
+   "changelog": "Ajoute l'aperçu qui défile sur les vidéos de la catégorie réservée",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
