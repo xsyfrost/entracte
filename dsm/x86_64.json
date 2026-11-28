@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.20-0057",
+   "version": "1.2.21-0058",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.20/entracte-x86_64-1.2.20-0057.spk",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.21/entracte-x86_64-1.2.21-0058.spk",
    "size": 134082560,
-   "md5": "b68373dafd8b902d7fa7a0e6454c9a8e",
+   "md5": "03a9bcca1757dc93f09614f3abf3e658",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Ajoute l'aperçu qui défile sur les vidéos de la catégorie réservée",
+   "changelog": "Aperçu des vidéos réservées : une image par seconde, sans les traits",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
