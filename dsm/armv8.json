@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.26-0063",
+   "version": "1.2.27-0064",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.26/entracte-armv8-1.2.26-0063.spk",
-   "size": 101560320,
-   "md5": "104b5dc06aa687942f2131db9ee30f83",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.27/entracte-armv8-1.2.27-0064.spk",
+   "size": 101570560,
+   "md5": "337d81f53eca9a1819e795cc7dd5f7cc",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Nouvel onglet Ce soir (web et Android) : ambiances, genres et sous-genres, note facultative, mode expert, plateformes en France, déjà sur Entracte, C411, bandes-annonces, envies par profil",
+   "changelog": "Ce soir : réglage Animation (avec, sans, seulement), sous-genres plus larges, plus de séries avec une note minimale, C411 plus rapide (bouton Télécharger immédiat, vérifications gardées 24 h)",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
