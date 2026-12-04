@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.24-0061",
+   "version": "1.2.25-0062",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.24/entracte-x86_64-1.2.24-0061.spk",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.25/entracte-x86_64-1.2.25-0062.spk",
    "size": 134645760,
-   "md5": "2313ea1cbadb2a2dcf620fb7f909ff52",
+   "md5": "6d619c380ae833946875065aaf9aa403",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Recherche sur C411 depuis la Seedbox (web et Android) : films, séries, documentaires, langues VFF/VFQ/VO/VOSTFR, envoi à la seedbox en un clic",
+   "changelog": "Recherche C411 : tri par pertinence puis par sources, bouton C411 plus large avec la loupe, nouvelle icône de la Seedbox, guide C411 simplifié",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
