@@ -113,27 +113,51 @@ Dans les deux cas, Entracte ne fait que lire le serveur (il n'y supprime, n'y re
 
 ## Chercher et télécharger sur C411
 
-Si vous avez un compte sur le tracker C411, Entracte peut y chercher un film, une série ou un documentaire, puis l'envoyer à votre seedbox. Il faut d'abord une seedbox réglée dans **Synchronisation** (ci-dessus) : c'est elle qui télécharge, puis Entracte rapatrie et range la vidéo comme d'habitude.
+Entracte peut chercher un film, une série ou un documentaire sur [C411](https://c411.org/), puis l'envoyer à votre seedbox en un clic. Il vous faut un compte C411 et une seedbox déjà réglée (voir [La synchronisation](#la-synchronisation--seedbox-ou-ftp--sftp) ci-dessus).
 
-**1. Créer la clé d'API sur C411 (une seule fois).** Sur c411.org, ouvrez votre profil, puis **Intégrations** (`c411.org/user/integrations`), et créez une clé :
+### Étape 1 : créer votre clé C411 (une seule fois)
 
-- **Label** : ce que vous voulez, par exemple « Entracte NAS ».
-- **Scopes** : cochez **seulement « Torznab/RSS (lecture) »**. C'est le seul droit dont Entracte a besoin. Laissez les autres décochés : « Upload », « Brouillons » ou « DL gratuits » permettraient, avec une clé volée, de publier ou de dépenser sous votre compte. Les droits ne se modifient plus après coup : pour en changer, il faut supprimer la clé et en recréer une.
-- Copiez la clé affichée. Ne l'envoyez à personne et ne la collez nulle part ailleurs que dans Entracte.
+1. Connectez-vous à C411, puis ouvrez la page **[Intégrations](https://c411.org/user/integrations)**.
+2. Dans **Label**, écrivez par exemple `Entracte NAS`.
+3. Dans **Scopes**, cochez **uniquement** la case **Torznab/RSS (lecture)**. Ne cochez rien d'autre.
+4. Cliquez sur **Créer une clé**, puis copiez la clé qui s'affiche.
 
-**2. La donner à Entracte.** Dans Entracte, ouvrez la **Seedbox** (l'icône en forme d'aimant, en haut à droite, visible des administrateurs seulement), puis cliquez sur le petit carré **C411** à gauche de « Ajouter un torrent ». La première fois, Entracte demande la clé : collez-la et cliquez sur **Enregistrer**. Il la vérifie auprès de C411 et la garde sur le NAS ; elle ne quitte jamais le serveur.
+> Gardez cette clé pour vous : elle donne accès à votre compte C411.
 
-**3. Chercher.** Tapez un titre, puis choisissez **Films**, **Séries** ou **Documentaires** (les autres catégories de C411 ne sont pas interrogées). Chaque résultat montre :
+### Étape 2 : la donner à Entracte (une seule fois)
 
-- la qualité (4K, 1080p, 720p) et la technique (BluRay, WEB, Dolby Vision, HDR…) ;
-- les langues : **VFF** (doublage France), **VFQ** (doublage Québec), **VO** (version originale), **VOSTFR** (VO sous-titrée). Dans les noms de fichiers, « VF2 » veut dire que les deux doublages, France et Québec, sont présents, et « MULTI » que la VO est incluse ;
-- la taille, le nombre de **sources** (ceux qui partagent : plus il y en a, plus c'est rapide), le nombre de **clients** (ceux qui téléchargent) et la date d'ajout.
+1. Dans Entracte, cliquez sur l'icône **Seedbox** (l'aimant, en haut à droite).
+2. Cliquez sur le carré vert **C411**, à gauche de « Ajouter un torrent ».
+3. Collez la clé, puis cliquez sur **Enregistrer**.
 
-Les filtres **Langue** et **Qualité** affinent la liste. Les résultats sont triés du plus partagé au moins partagé.
+C'est fait : Entracte garde la clé sur le NAS, vous n'aurez plus à la saisir.
 
-**4. Télécharger.** Le bouton **Télécharger** envoie le torrent à la seedbox, dans la bonne catégorie. Il passe à « Envoyé » ; la vidéo arrive ensuite sur le NAS à la synchronisation suivante et apparaît dans **Mes envois**.
+### Étape 3 : chercher et télécharger
 
-C411 limite les recherches à 15 par minute : si vous enchaînez très vite, Entracte attend quelques secondes entre deux recherches. Si C411 refuse un jour la clé (supprimée ou expirée), recréez-en une comme au point 1 ; Entracte la redemandera.
+1. Cliquez sur le carré **C411**, tapez un titre, puis **Rechercher**.
+2. Choisissez **Films**, **Séries** ou **Documentaires**.
+3. Repérez le bon fichier : les plus partagés sont en haut.
+4. Cliquez sur **Télécharger**. La vidéo part sur la seedbox, puis arrive toute seule dans Entracte.
+
+### Lire un résultat
+
+| Ce que vous voyez | Ce que ça veut dire |
+|---|---|
+| **4K**, **1080p**, **720p** | La qualité de l'image. |
+| **VFF** | Doublé en français de France. |
+| **VFQ** | Doublé en français du Québec. |
+| **VO** | La version originale est incluse. |
+| **VOSTFR** | Version originale sous-titrée en français. |
+| **▲ Sources** | Les personnes qui partagent le fichier : plus il y en a, plus c'est rapide. |
+| **▼ Clients** | Les personnes qui le téléchargent en ce moment. |
+
+Les boutons **Langue** et **Qualité** servent à trier la liste, par exemple pour ne garder que la VFF en 1080p.
+
+### En cas de souci
+
+- **« C411 refuse cette clé »** : la clé est incomplète, ou elle n'a pas la case Torznab/RSS. Recréez-en une sur la page [Intégrations](https://c411.org/user/integrations).
+- **« Aucune seedbox active »** : réglez d'abord la seedbox dans **Réglages**, **Synchronisation**.
+- **La recherche met quelques secondes** : c'est normal, C411 n'accepte que 15 recherches par minute.
 
 ## Regarder depuis l'extérieur (Tailscale)
 
