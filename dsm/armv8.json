@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.30-0067",
+   "version": "1.2.31-0068",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.30/entracte-armv8-1.2.30-0067.spk",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.31/entracte-armv8-1.2.31-0068.spk",
    "size": 101591040,
-   "md5": "efe0d1b3de3b29edbb19008b73727222",
+   "md5": "fd4d52a4b48cef38a1f07cb018a6244f",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Hors ligne : allégée d'office, deux conversions à la fois, rangée Téléchargés, démarrage hors ligne plus rapide",
+   "changelog": "Chargements façon cinéma : cassette VHS, vieux projecteur, compte à rebours ou pop-corn tirés au hasard, avec une phrase pour rire (web et Android)",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
