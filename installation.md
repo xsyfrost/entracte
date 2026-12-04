@@ -111,6 +111,30 @@ Dans **Réglages**, **Synchronisation**, **Ajouter un serveur**, choisissez le t
 
 Dans les deux cas, Entracte ne fait que lire le serveur (il n'y supprime, n'y renomme et n'y dépose jamais rien), ne rapatrie chaque vidéo qu'une fois, puis la range seule. Dans **Où ranger**, choisissez le dossier des Films, des Séries et des Documentaires. Entracte doit avoir le droit d'écrire dans ces dossiers (voir « pas le droit de lire » plus haut, et cochez Lecture/Écriture).
 
+## Chercher et télécharger sur C411
+
+Si vous avez un compte sur le tracker C411, Entracte peut y chercher un film, une série ou un documentaire, puis l'envoyer à votre seedbox. Il faut d'abord une seedbox réglée dans **Synchronisation** (ci-dessus) : c'est elle qui télécharge, puis Entracte rapatrie et range la vidéo comme d'habitude.
+
+**1. Créer la clé d'API sur C411 (une seule fois).** Sur c411.org, ouvrez votre profil, puis **Intégrations** (`c411.org/user/integrations`), et créez une clé :
+
+- **Label** : ce que vous voulez, par exemple « Entracte NAS ».
+- **Scopes** : cochez **seulement « Torznab/RSS (lecture) »**. C'est le seul droit dont Entracte a besoin. Laissez les autres décochés : « Upload », « Brouillons » ou « DL gratuits » permettraient, avec une clé volée, de publier ou de dépenser sous votre compte. Les droits ne se modifient plus après coup : pour en changer, il faut supprimer la clé et en recréer une.
+- Copiez la clé affichée. Ne l'envoyez à personne et ne la collez nulle part ailleurs que dans Entracte.
+
+**2. La donner à Entracte.** Dans Entracte, ouvrez la **Seedbox** (l'icône en forme d'aimant, en haut à droite, visible des administrateurs seulement), puis cliquez sur le petit carré **C411** à gauche de « Ajouter un torrent ». La première fois, Entracte demande la clé : collez-la et cliquez sur **Enregistrer**. Il la vérifie auprès de C411 et la garde sur le NAS ; elle ne quitte jamais le serveur.
+
+**3. Chercher.** Tapez un titre, puis choisissez **Films**, **Séries** ou **Documentaires** (les autres catégories de C411 ne sont pas interrogées). Chaque résultat montre :
+
+- la qualité (4K, 1080p, 720p) et la technique (BluRay, WEB, Dolby Vision, HDR…) ;
+- les langues : **VFF** (doublage France), **VFQ** (doublage Québec), **VO** (version originale), **VOSTFR** (VO sous-titrée). Dans les noms de fichiers, « VF2 » veut dire que les deux doublages, France et Québec, sont présents, et « MULTI » que la VO est incluse ;
+- la taille, le nombre de **sources** (ceux qui partagent : plus il y en a, plus c'est rapide), le nombre de **clients** (ceux qui téléchargent) et la date d'ajout.
+
+Les filtres **Langue** et **Qualité** affinent la liste. Les résultats sont triés du plus partagé au moins partagé.
+
+**4. Télécharger.** Le bouton **Télécharger** envoie le torrent à la seedbox, dans la bonne catégorie. Il passe à « Envoyé » ; la vidéo arrive ensuite sur le NAS à la synchronisation suivante et apparaît dans **Mes envois**.
+
+C411 limite les recherches à 15 par minute : si vous enchaînez très vite, Entracte attend quelques secondes entre deux recherches. Si C411 refuse un jour la clé (supprimée ou expirée), recréez-en une comme au point 1 ; Entracte la redemandera.
+
 ## Regarder depuis l'extérieur (Tailscale)
 
 Entracte n'est jamais ouvert directement sur Internet. Pour regarder hors de la maison (vacances, 4G), téléphones et tablettes passent par **Tailscale**, un réseau privé chiffré (WireGuard). Il est gratuit jusqu'à 100 appareils et n'ouvre aucun port sur la box : vu d'Internet, il n'y a rien à attaquer. Il fonctionne quel que soit le routeur ou la box.
