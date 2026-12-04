@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.25-0062",
+   "version": "1.2.26-0063",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.25/entracte-armv8-1.2.25-0062.spk",
-   "size": 101488640,
-   "md5": "77a42c4ccb5644aba6023fc6034406ff",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.26/entracte-armv8-1.2.26-0063.spk",
+   "size": 101560320,
+   "md5": "104b5dc06aa687942f2131db9ee30f83",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Recherche C411 : tri par pertinence puis par sources, bouton C411 plus large avec la loupe, nouvelle icône de la Seedbox, guide C411 simplifié",
+   "changelog": "Nouvel onglet Ce soir (web et Android) : ambiances, genres et sous-genres, note facultative, mode expert, plateformes en France, déjà sur Entracte, C411, bandes-annonces, envies par profil",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
