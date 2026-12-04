@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.28-0065",
+   "version": "1.2.29-0066",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.28/entracte-armv8-1.2.28-0065.spk",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.29/entracte-armv8-1.2.29-0066.spk",
    "size": 101570560,
-   "md5": "d5c569101f3c9375c3d89eeb441fa9f4",
+   "md5": "cf616e0bde3009c1684b5ea06ba474a1",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Ce soir : réglage Animation (avec, sans, seulement), sous-genres plus larges, plus de séries avec une note minimale, C411 plus rapide, correction de l'affichage quand aucun résultat",
+   "changelog": "Ce soir : vérification C411 plus rapide (lancée par le serveur dès la recherche), plateformes lisibles (logo et nom)",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
