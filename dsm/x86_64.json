@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.32-0069",
+   "version": "1.2.33-0070",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.32/entracte-x86_64-1.2.32-0069.spk",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.33/entracte-x86_64-1.2.33-0070.spk",
    "size": 134758400,
-   "md5": "a62076a410fabfb320a792adf5bc196d",
+   "md5": "1b5dbd6784d1cd2442c3243ac07b4530",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Ce soir : toujours des résultats (critères relâchés s'il le faut, la page dit lesquels), années depuis 2000 par défaut \n spinner centré qui change pendant un long chargement",
+   "changelog": "Télévision : Ce soir se pilote à la télécommande (sélection bien visible, la page suit, filtres repliables avec leur résumé, haut et bas passent d'une rangée à la suivante)\nTélévision : C411 garde la main après Télécharger (le bouton devient Envoyé au lieu de disparaître), le champ de recherche ne prend plus les flèches, OK ouvre le clavier",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
