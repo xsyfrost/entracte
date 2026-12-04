@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.31-0068",
+   "version": "1.2.32-0069",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.31/entracte-x86_64-1.2.31-0068.spk",
-   "size": 134748160,
-   "md5": "f1b8cbfd4eaf5dccad21370884261568",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.32/entracte-x86_64-1.2.32-0069.spk",
+   "size": 134758400,
+   "md5": "a62076a410fabfb320a792adf5bc196d",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Chargements façon cinéma : cassette VHS, vieux projecteur, compte à rebours ou pop-corn tirés au hasard, avec une phrase pour rire (web et Android)",
+   "changelog": "Ce soir : toujours des résultats (critères relâchés s'il le faut, la page dit lesquels), années depuis 2000 par défaut \n spinner centré qui change pendant un long chargement",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
