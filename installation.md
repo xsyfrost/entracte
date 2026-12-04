@@ -111,6 +111,18 @@ Dans **Réglages**, **Synchronisation**, **Ajouter un serveur**, choisissez le t
 
 Dans les deux cas, Entracte ne fait que lire le serveur (il n'y supprime, n'y renomme et n'y dépose jamais rien), ne rapatrie chaque vidéo qu'une fois, puis la range seule. Dans **Où ranger**, choisissez le dossier des Films, des Séries et des Documentaires. Entracte doit avoir le droit d'écrire dans ces dossiers (voir « pas le droit de lire » plus haut, et cochez Lecture/Écriture).
 
+## Ce soir : trouver quoi regarder
+
+L'onglet **Ce soir** (sur téléphone, l'icône en forme de lune en haut) aide à choisir un film ou une série en combinant des critères. Il faut la clé TMDB (voir le premier lancement).
+
+1. Partez d'une **envie** enregistrée (par exemple « Soirée en amoureux ») ou d'une **ambiance** : Noël, histoire vraie, feel good, frissons, pépites méconnues, films cultes, twist final, années 80…
+2. Affinez : films ou séries, **note minimale** (facultative), **genres** puis **sous-genres** (dans Fantastique : vampires, fantômes, loups-garous…), langue d'origine, et **Où** : déjà sur Entracte ou pas encore chez vous.
+3. Le **Mode expert** ajoute : un acteur ou un réalisateur, des mots-clés, un studio ou une chaîne (Pixar, Ghibli, A24, Netflix, HBO…), des genres à exclure, le pays, l'époque, la durée, la popularité, l'âge conseillé, les séries terminées ou les mini-séries, et « pas encore vu par ce profil ».
+4. Chaque affiche montre la note, les plateformes où le titre est disponible en France (un **+** doré signale un abonnement supplémentaire, comme une chaîne ajoutée à Prime Video), et si le titre est déjà sur Entracte. Pour les administrateurs, Entracte regarde aussi s'il est sur C411.
+5. **Bande-annonce** la montre ; **Regarder** ouvre le titre s'il est déjà chez vous ; **Télécharger** ouvre la recherche C411 sur ce titre.
+
+Pour garder une recherche, cliquez sur **+ Enregistrer cette recherche** : elle rejoint « Mes envies » de votre profil (sur téléphone, un appui long sur une envie la supprime).
+
 ## Chercher et télécharger sur C411
 
 Entracte peut chercher un film, une série ou un documentaire sur [C411](https://c411.org/), puis l'envoyer à votre seedbox en un clic. Il vous faut un compte C411 et une seedbox déjà réglée (voir [La synchronisation](#la-synchronisation--seedbox-ou-ftp--sftp) ci-dessus).
