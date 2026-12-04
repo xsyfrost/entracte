@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.29-0066",
+   "version": "1.2.30-0067",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.29/entracte-armv8-1.2.29-0066.spk",
-   "size": 101570560,
-   "md5": "cf616e0bde3009c1684b5ea06ba474a1",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.30/entracte-armv8-1.2.30-0067.spk",
+   "size": 101591040,
+   "md5": "efe0d1b3de3b29edbb19008b73727222",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Ce soir : vérification C411 plus rapide (lancée par le serveur dès la recherche), plateformes lisibles (logo et nom)",
+   "changelog": "Hors ligne : allégée d'office, deux conversions à la fois, rangée Téléchargés, démarrage hors ligne plus rapide",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
