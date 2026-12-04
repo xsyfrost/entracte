@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.33-0070",
+   "version": "1.2.34-0071",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.33/entracte-x86_64-1.2.33-0070.spk",
-   "size": 134758400,
-   "md5": "1b5dbd6784d1cd2442c3243ac07b4530",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.34/entracte-x86_64-1.2.34-0071.spk",
+   "size": 134789120,
+   "md5": "2545d5d122cd08047dfccec6fdec6c2f",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Télévision : Ce soir se pilote à la télécommande (sélection bien visible, la page suit, filtres repliables avec leur résumé, haut et bas passent d'une rangée à la suivante)\nTélévision : C411 garde la main après Télécharger (le bouton devient Envoyé au lieu de disparaître), le champ de recherche ne prend plus les flèches, OK ouvre le clavier",
+   "changelog": "Suivi après Télécharger : étapes numérotées (1 Envoyé, 2 Seedbox, 3 Copie vers le NAS, 4 Bibliothèque, 5 Prêt) avec barre, taille et temps restant dans la ligne C411, puis Voir\nRangée En cours sur l'accueil et anneau sur l'icône Seedbox \n les cartes de Ce soir suivent aussi\nSeedbox relue toutes les 20 s tant qu'un téléchargement attend",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
