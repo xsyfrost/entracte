@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.34-0071",
+   "version": "1.2.35-0073",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.34/entracte-x86_64-1.2.34-0071.spk",
-   "size": 134789120,
-   "md5": "2545d5d122cd08047dfccec6fdec6c2f",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.35/entracte-x86_64-1.2.35-0073.spk",
+   "size": 138434560,
+   "md5": "a8fc0a6c03e415b57854f4b950942aef",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Suivi après Télécharger : étapes numérotées (1 Envoyé, 2 Seedbox, 3 Copie vers le NAS, 4 Bibliothèque, 5 Prêt) avec barre, taille et temps restant dans la ligne C411, puis Voir\nRangée En cours sur l'accueil et anneau sur l'icône Seedbox \n les cartes de Ce soir suivent aussi\nSeedbox relue toutes les 20 s tant qu'un téléchargement attend",
+   "changelog": "Accès de l'extérieur intégré : tunnel WireGuard dans le serveur et l'appli, sans Tailscale ni appli à installer (port UDP 51820 à ouvrir sur la box)",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
