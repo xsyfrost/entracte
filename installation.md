@@ -171,6 +171,58 @@ Les boutons **Langue** et **Qualité** servent à trier la liste, par exemple po
 - **« Aucune seedbox active »** : réglez d'abord la seedbox dans **Réglages**, **Synchronisation**.
 - **La recherche met quelques secondes** : c'est normal, C411 n'accepte que 15 recherches par minute.
 
+## Regarder depuis l'extérieur
+
+Entracte a son propre tunnel chiffré (WireGuard), intégré au serveur et à l'appli. **Aucune appli à installer, aucun compte à créer.** Il faut seulement, une fois, dire à la box de laisser passer Entracte : c'est l'ouverture d'un port.
+
+> Cette méthode arrive avec la prochaine version d'Entracte. En attendant, Tailscale reste en place : voir plus bas « Ancienne méthode ».
+
+### 1. Trouver l'adresse du NAS
+Dans DSM, *Panneau de configuration › Réseau › Interface réseau* : l'adresse commence en général par `192.168.` (par exemple `192.168.1.20`). Entracte l'affiche aussi dans *Réglages › Accès de l'extérieur*.
+
+### 2. Ouvrir le port sur la box
+Dans l'interface de la box, rubrique **Redirection de port** (selon la box : *Gestion des ports*, *NAT/PAT*, *Port forwarding* ou *Serveur virtuel*), ajouter une règle :
+
+| Protocole | Port externe | Adresse de destination | Port interne |
+|---|---|---|---|
+| **UDP** | **51820** | l'adresse du NAS | **51820** |
+
+Sur une Freebox : *Freebox OS › Paramètres de la Freebox › Mode avancé › Gestion des ports › Ajouter une redirection*.
+
+### 3. Si la maison a deux appareils (box + routeur Wi-Fi)
+C'est le cas quand le Wi-Fi vient d'un routeur séparé (ASUS, TP-Link…) branché derrière la box. Il faut alors **deux règles**, une sur chaque appareil :
+- sur le **routeur Wi-Fi** : UDP 51820 vers l'adresse du NAS ;
+- sur la **box** : UDP 51820 vers l'adresse du routeur, celle qu'il affiche comme « IP WAN » sur sa page d'accueil.
+
+Entracte repère ce cas et le signale dans *Réglages › Accès de l'extérieur*.
+
+### 4. Dans l'appli, à la maison
+Ouvrir Entracte une fois en Wi-Fi. Le téléphone s'appaire tout seul avec le NAS et retient son adresse sur Internet. Il apparaît dans *Réglages › Regarder depuis l'extérieur*.
+
+### 5. Dehors
+Ouvrir Entracte, rien d'autre : il bascule seul sur le tunnel et s'ouvre à l'empreinte (ou au code du téléphone). L'accès de l'extérieur se fait par l'appli ; un navigateur ne peut pas l'utiliser.
+
+### Bon à savoir
+- **Sécurité** : le port ouvert ne répond qu'aux appareils appairés. Pour le reste d'Internet, il n'y a rien à cet endroit.
+- **Appareil perdu** : *Réglages › Regarder depuis l'extérieur*, bouton *Retirer*. Il ne peut plus se connecter.
+- **Si l'adresse de la box change** (rare, et jamais avec une adresse fixe) : l'appli le dit dehors. Il suffit de l'ouvrir une fois en Wi-Fi à la maison pour qu'elle reprenne la nouvelle adresse.
+
+### Ancienne méthode (Tailscale), jusqu'à la prochaine version
+1. Compte gratuit sur [tailscale.com](https://login.tailscale.com/start).
+2. Sur le NAS : *Centre de paquets › Tailscale › Installer*, se connecter, puis tâche **root** au **Démarrage** dans le *Planificateur de tâches* avec ce script :
+   ```
+   /var/packages/Tailscale/target/bin/tailscale configure-host; synosystemctl restart pkgctl-Tailscale.service
+   ```
+3. Appli **Tailscale** sur chaque téléphone, même compte ; ouvrir Entracte une fois en Wi-Fi ; dehors, activer Tailscale puis ouvrir Entracte.
+
+Une fois la nouvelle version installée, Tailscale peut être désinstallé du NAS et des téléphones.
+
+## En cas de souci
+
+- **« C411 refuse cette clé »** : la clé est incomplète, ou elle n'a pas la case Torznab/RSS. Recréez-en une sur la page [Intégrations](https://c411.org/user/integrations).
+- **« Aucune seedbox active »** : réglez d'abord la seedbox dans **Réglages**, **Synchronisation**.
+- **La recherche met quelques secondes** : c'est normal, C411 n'accepte que 15 recherches par minute.
+
 ## Regarder depuis l'extérieur (Tailscale)
 
 Entracte n'est jamais ouvert directement sur Internet. Pour regarder hors de la maison (vacances, 4G), téléphones et tablettes passent par **Tailscale**, un réseau privé chiffré (WireGuard). Il est gratuit jusqu'à 100 appareils et n'ouvre aucun port sur la box : vu d'Internet, il n'y a rien à attaquer. Il fonctionne quel que soit le routeur ou la box.
