@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.35-0073",
+   "version": "1.2.36-0074",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.35/entracte-armv8-1.2.35-0073.spk",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.36/entracte-armv8-1.2.36-0074.spk",
    "size": 105205760,
-   "md5": "07a11429a399318fb6c67403aae10ba3",
+   "md5": "6d9531e9774280e139d07b470fbc8f09",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Accès de l'extérieur intégré : tunnel WireGuard dans le serveur et l'appli, sans Tailscale ni appli à installer (port UDP 51820 à ouvrir sur la box)",
+   "changelog": "C411 : recherche avec saison et épisode (saison 14 épisode 4, s04e11, points), saison et épisode affichés sur chaque résultat",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
