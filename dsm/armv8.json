@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.37-0075",
+   "version": "1.2.38-0076",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.37/entracte-armv8-1.2.37-0075.spk",
-   "size": 105195520,
-   "md5": "823cad39dce0953037e03b5710475da4",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.38/entracte-armv8-1.2.38-0076.spk",
+   "size": 105205760,
+   "md5": "280060a3f3e510a48e6d0a5c69c13737",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "C411 : tri par saison et épisode demandés, séries renumérotées (Doctor Who saison 14 = 2024 saison 1)",
+   "changelog": "C411 : la recherche cumule épisode, saison et titre jusqu'à trouver le bon \n série renumérotée signalée (= saison 14)",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
