@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.38-0076",
+   "version": "1.2.39-0077",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.38/entracte-armv8-1.2.38-0076.spk",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.39/entracte-armv8-1.2.39-0077.spk",
    "size": 105205760,
-   "md5": "280060a3f3e510a48e6d0a5c69c13737",
+   "md5": "bf0dac511bff2d4c5f9e3382b4cfe68e",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "C411 : la recherche cumule épisode, saison et titre jusqu'à trouver le bon \n série renumérotée signalée (= saison 14)",
+   "changelog": "C411 : recherche immédiate (quota compté sur la minute, Ce soir passe après), mention de saison renumérotée retirée",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
