@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.41-0079",
+   "version": "1.2.42-0080",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.41/entracte-x86_64-1.2.41-0079.spk",
-   "size": 138465280,
-   "md5": "171f060207b62a32e11c7655b50003b4",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.42/entracte-x86_64-1.2.42-0080.spk",
+   "size": 138475520,
+   "md5": "8f43efb5a73672c40bf35f673f7b6dac",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "C411 : nom complet, tri récent/poids, bande-annonce, épisode et saison en couleurs \n Ce soir : masquer et réafficher des titres",
+   "changelog": "C411 : tri Récent et Poids dans les deux sens \n boutons des résultats sur téléphone",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
