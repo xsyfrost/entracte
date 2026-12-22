@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.42-0080",
+   "version": "1.2.43-0081",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.42/entracte-x86_64-1.2.42-0080.spk",
-   "size": 138475520,
-   "md5": "8f43efb5a73672c40bf35f673f7b6dac",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.43/entracte-x86_64-1.2.43-0081.spk",
+   "size": 138526720,
+   "md5": "816bda213fa6b557bcf2fd4cf43e4f38",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "C411 : tri Récent et Poids dans les deux sens \n boutons des résultats sur téléphone",
+   "changelog": "Invitations : accès pour une personne sans NAS, limite en Go par semaine, jamais Adulte",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
