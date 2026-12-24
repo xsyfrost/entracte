@@ -175,8 +175,6 @@ Les boutons **Langue** et **Qualité** servent à trier la liste, par exemple po
 
 Entracte a son propre tunnel chiffré (WireGuard), intégré au serveur et à l'appli. **Aucune appli à installer, aucun compte à créer.** Il faut seulement, une fois, dire à la box de laisser passer Entracte : c'est l'ouverture d'un port.
 
-> Cette méthode arrive avec la prochaine version d'Entracte. En attendant, Tailscale reste en place : voir plus bas « Ancienne méthode ».
-
 ### 1. Trouver l'adresse du NAS
 Dans DSM, *Panneau de configuration › Réseau › Interface réseau* : l'adresse commence en général par `192.168.` (par exemple `192.168.1.20`). Entracte l'affiche aussi dans *Réglages › Accès de l'extérieur*.
 
@@ -206,39 +204,6 @@ Ouvrir Entracte, rien d'autre : il bascule seul sur le tunnel et s'ouvre à l'em
 - **Sécurité** : le port ouvert ne répond qu'aux appareils appairés. Pour le reste d'Internet, il n'y a rien à cet endroit.
 - **Appareil perdu** : *Réglages › Regarder depuis l'extérieur*, bouton *Retirer*. Il ne peut plus se connecter.
 - **Si l'adresse de la box change** (rare, et jamais avec une adresse fixe) : l'appli le dit dehors. Il suffit de l'ouvrir une fois en Wi-Fi à la maison pour qu'elle reprenne la nouvelle adresse.
-
-### Ancienne méthode (Tailscale), jusqu'à la prochaine version
-1. Compte gratuit sur [tailscale.com](https://login.tailscale.com/start).
-2. Sur le NAS : *Centre de paquets › Tailscale › Installer*, se connecter, puis tâche **root** au **Démarrage** dans le *Planificateur de tâches* avec ce script :
-   ```
-   /var/packages/Tailscale/target/bin/tailscale configure-host; synosystemctl restart pkgctl-Tailscale.service
-   ```
-3. Appli **Tailscale** sur chaque téléphone, même compte ; ouvrir Entracte une fois en Wi-Fi ; dehors, activer Tailscale puis ouvrir Entracte.
-
-Une fois la nouvelle version installée, Tailscale peut être désinstallé du NAS et des téléphones.
-
-## En cas de souci
-
-- **« C411 refuse cette clé »** : la clé est incomplète, ou elle n'a pas la case Torznab/RSS. Recréez-en une sur la page [Intégrations](https://c411.org/user/integrations).
-- **« Aucune seedbox active »** : réglez d'abord la seedbox dans **Réglages**, **Synchronisation**.
-- **La recherche met quelques secondes** : c'est normal, C411 n'accepte que 15 recherches par minute.
-
-## Regarder depuis l'extérieur (Tailscale)
-
-Entracte n'est jamais ouvert directement sur Internet. Pour regarder hors de la maison (vacances, 4G), téléphones et tablettes passent par **Tailscale**, un réseau privé chiffré (WireGuard). Il est gratuit jusqu'à 100 appareils et n'ouvre aucun port sur la box : vu d'Internet, il n'y a rien à attaquer. Il fonctionne quel que soit le routeur ou la box.
-
-1. **Créer un compte gratuit** sur [tailscale.com](https://login.tailscale.com/start), avec un compte Google, Microsoft, Apple ou GitHub. C'est la seule inscription.
-2. **Sur le NAS** : *Centre de paquets*, chercher **Tailscale**, *Installer*, *Ouvrir*, puis se connecter avec ce compte.
-3. **Passer Tailscale en mode TUN** (une seule fois) : *Panneau de configuration › Planificateur de tâches › Créer › Tâche déclenchée › Script défini par l'utilisateur*. Utilisateur **root**, événement **Démarrage**, et ce script :
-   ```
-   /var/packages/Tailscale/target/bin/tailscale configure-host; synosystemctl restart pkgctl-Tailscale.service
-   ```
-   Enregistrer, puis clic droit sur la tâche, *Exécuter*.
-4. **Sur chaque téléphone ou tablette** : installer l'appli **Tailscale** (Android, iOS) et se connecter avec le même compte.
-5. **Dans Entracte, à la maison** : ouvrir l'appli une fois en Wi-Fi. Elle retient toute seule l'adresse Tailscale du NAS, et le téléphone devient un appareil autorisé (liste dans *Réglages › Regarder depuis l'extérieur*).
-6. **Dehors** : activer Tailscale et ouvrir Entracte. Il bascule seul sur l'adresse Tailscale et s'ouvre à l'empreinte (ou au code du téléphone), sans prénom ni mot de passe. Dans un navigateur, utiliser l'adresse Tailscale affichée dans *Réglages › Accès de l'extérieur* (du type `http://100.x.y.z:8420`), avec le prénom et un mot de passe choisi à la maison dans *Réglages › Regarder depuis l'extérieur*.
-
-Un appareil perdu se retire dans *Réglages › Regarder depuis l'extérieur* (bouton *Retirer*), et peut aussi être supprimé dans la console Tailscale (*Machines*). Pour donner accès à un proche, partager le NAS depuis la console (*Machines › le NAS › Share*) : il garde son propre compte Tailscale. La même procédure est rappelée dans Entracte, *Réglages › Accès de l'extérieur*.
 
 ## En cas de souci
 
