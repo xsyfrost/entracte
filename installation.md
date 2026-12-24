@@ -48,7 +48,7 @@ Sans la source (installation à la main) : sur https://github.com/xsyfrost/entra
 
 ## 3. Les mises à jour
 
-Plus rien à faire : à chaque nouvelle version publiée, le NAS l'installe tout seul (en général dans la nuit), les téléphones proposent leur mise à jour à l'ouverture, et les télévisions installées depuis le NAS sont mises à jour sans rien toucher (jamais pendant qu'on regarde).
+Plus rien à faire. Dès que vous ouvrez Entracte (site, téléphone ou télévision), et sinon toutes les heures, le NAS regarde s'il existe une nouvelle version, la télécharge et l'installe tout seul, jamais pendant une lecture ou une copie. Le Centre de paquets sert de secours et peut afficher un numéro plus ancien : le bon est dans **Réglages**, **5. Mises à jour**, où l'on peut aussi couper cette mise à jour automatique. Les téléphones proposent leur mise à jour à l'ouverture, et les télévisions installées depuis le NAS sont mises à jour sans rien toucher (jamais pendant qu'on regarde).
 
 Dans Entracte, **Réglages**, **Installation**, étape **Mises à jour** : la version installée, la dernière publiée, les fichiers à télécharger (paquet du NAS, application Android) et les trois réglages ci-dessus, cochés en vert dès qu'ils sont faits.
 
@@ -100,14 +100,18 @@ Dans cette catégorie, l'onglet **En ligne** cherche des vidéos sur les platefo
 
 ## La synchronisation : seedbox ou FTP / SFTP
 
-Dans **Réglages**, **Synchronisation**, **Ajouter un serveur**, choisissez le type :
+Dans **Réglages**, **Synchronisation**, cliquez sur **Connecter ma seedbox** :
 
 ![La synchronisation](img/16-synchronisation.png)
 
-<img src="img/17-nouvelle-source.png" alt="Le formulaire d'une nouvelle source" width="420">
+<img src="img/17-nouvelle-source.png" alt="Le formulaire de la seedbox" width="420">
 
-- **Seedbox ruTorrent (conseillé)** : l'adresse de ruTorrent (`https://…/rutorrent/`), puis les identifiants FTP de la seedbox (ceux de ruTorrent sont souvent les mêmes). Protocole **FTPS** et port **21** le plus souvent, ou **SFTP** et port **22**. Indiquez votre **étiquette** ruTorrent (par exemple votre prénom) si la seedbox est partagée.
-- **Serveur FTP ou SFTP** : un simple dossier, copié en entier quand vous cliquez sur **Tout récupérer**.
+1. **Adresse de ruTorrent** : copiez celle de votre navigateur (`https://…/rutorrent/`).
+2. **Identifiant** et **mot de passe** : ceux de la seedbox.
+3. **Votre dossier et étiquette** : par exemple votre prénom, si la seedbox est partagée. Seul dessus, laissez vide.
+4. Cliquez sur **Connecter**. Entracte cherche lui-même le protocole, le port et le dossier (jusqu'à une minute), puis affiche ce qu'il a trouvé.
+
+Rien n'est enregistré si la connexion échoue. Votre hébergeur donne un port particulier, ou vous voulez copier un simple dossier FTP ? Ouvrez **Réglages avancés**.
 
 **Rien ne se copie tout seul.** Entracte ne prend que ce que vous choisissez dans la page **Seedbox**, ou le torrent que vous envoyez depuis Entracte : il est copié sur le NAS dès qu'il est fini, puis rangé. Vos torrents restent en partage sur la seedbox. Dans **Où ranger**, choisissez le dossier des Films, des Séries et des Documentaires.
 
@@ -178,7 +182,7 @@ Les boutons **Langue** et **Qualité** servent à trier la liste, par exemple po
   5. Dans le **Centre de paquets**, arrêtez Entracte, démarrez-le, puis enregistrez de nouveau la clé.
 
   Si l'erreur revient, regardez si un DNS est donné en IPv6 (**Réseau**, **Interface réseau**), ou si un filtre comme AdGuard, Pi-hole ou DNS Server bloque `c411.org`.
-- **Un téléchargement reste sur « Vers le NAS, 0 % »** : le NAS n'arrive pas à lire la seedbox. Le plus souvent, le protocole ne correspond pas au port. Dans **Réglages**, **Synchronisation**, modifiez la seedbox : le port **21** va avec **FTPS** (ou FTP), le port **22** avec **SFTP**. Utilisez le test de connexion, enregistrez, puis relancez le téléchargement avec la flèche ronde **↻** à côté de lui, dans la page Seedbox. La **croix** le retire de la liste, sans rien supprimer sur la seedbox.
+- **Un téléchargement reste sur « Vers le NAS, 0 % »** : le NAS n'arrive pas à lire la seedbox. Le plus souvent, le protocole ne correspond pas au port. Dans **Réglages**, **Synchronisation**, **Modifier**, cliquez sur **Connecter** : Entracte retrouve seul le bon réglage. À la main, dans **Réglages avancés** : le port **21** va avec **FTPS** (ou FTP), le port **22** avec **SFTP**. Utilisez le test de connexion, enregistrez, puis relancez le téléchargement avec la flèche ronde **↻** à côté de lui, dans la page Seedbox. La **croix** le retire de la liste, sans rien supprimer sur la seedbox.
 - **« C411 bloque la connexion de ce NAS »** : C411 refuse la connexion avant même de regarder la clé. Réessayez plus tard.
 - **« Aucune seedbox active »** : réglez d'abord la seedbox dans **Réglages**, **Synchronisation**.
 - **La recherche met quelques secondes** : c'est normal, C411 n'accepte que 15 recherches par minute.
