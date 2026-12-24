@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.46-0084",
+   "version": "1.2.47-0085",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.46/entracte-armv8-1.2.46-0084.spk",
-   "size": 105379840,
-   "md5": "07c036bae19f4cff33a34a89b30e890b",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.47/entracte-armv8-1.2.47-0085.spk",
+   "size": 105441280,
+   "md5": "b6ae2af1cb19bb476968e1d181bf3f76",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Plus aucune copie automatique : seulement ce que vous choisissez\n Relancer, retirer ou arrêter un téléchargement, même en cours, et échecs signalés\n La bibliothèque se met à jour toute seule sur tous les écrans, avec un bouton Actualiser\n Titres déjà vus à la fin, et masquables\n Choix des personnes qui voient chaque dossier\n Diagnostic à copier en un clic\n C411 : erreurs de connexion expliquées\n Guide mis à jour",
+   "changelog": "Le NAS se met à jour tout seul quand vous ouvrez Entracte, jamais pendant une lecture\n Seedbox : fenêtre Détails avec bande-annonce, note, durée et résumé\n Seedbox : un seul formulaire, Entracte trouve le reste\n Corriger le film ou choisir une autre affiche, aussi sur téléphone et télévision\n Appli : masquer les vus, bouton Actualiser sur télévision, diagnostic à copier ou partager\n Choix des dossiers dès l'ajout d'un profil",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
