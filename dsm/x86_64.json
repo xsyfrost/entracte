@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.47-0085",
+   "version": "1.2.48-0086",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.47/entracte-x86_64-1.2.47-0085.spk",
-   "size": 138690560,
-   "md5": "b1e50088fb7c9016410aa2ccfce6e68c",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.48/entracte-x86_64-1.2.48-0086.spk",
+   "size": 138782720,
+   "md5": "4f6f00d288bf18b52149ecbe2990b400",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Le NAS se met à jour tout seul quand vous ouvrez Entracte, jamais pendant une lecture\n Seedbox : fenêtre Détails avec bande-annonce, note, durée et résumé\n Seedbox : un seul formulaire, Entracte trouve le reste\n Corriger le film ou choisir une autre affiche, aussi sur téléphone et télévision\n Appli : masquer les vus, bouton Actualiser sur télévision, diagnostic à copier ou partager\n Choix des dossiers dès l'ajout d'un profil",
+   "changelog": "Seedbox : trois champs seulement, plus aucun réglage FTP, les films passent par ruTorrent\n Seedbox : un vrai test étape par étape, qui lit un de vos films, même quand vous modifiez\n Seedbox : rien n'est enregistré si le test échoue, et les vieilles erreurs ne restent plus affichées\n Une copie coupée par la seedbox reprend toute seule\n Appli : animation et son à l'ouverture, réglable dans le menu du profil",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
