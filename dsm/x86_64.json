@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.48-0086",
+   "version": "1.2.49-0087",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.48/entracte-x86_64-1.2.48-0086.spk",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.49/entracte-x86_64-1.2.49-0087.spk",
    "size": 138782720,
-   "md5": "4f6f00d288bf18b52149ecbe2990b400",
+   "md5": "e03568b8601c9786b6ba9e80b6c8b323",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Seedbox : trois champs seulement, plus aucun réglage FTP, les films passent par ruTorrent\n Seedbox : un vrai test étape par étape, qui lit un de vos films, même quand vous modifiez\n Seedbox : rien n'est enregistré si le test échoue, et les vieilles erreurs ne restent plus affichées\n Une copie coupée par la seedbox reprend toute seule\n Appli : animation et son à l'ouverture, réglable dans le menu du profil",
+   "changelog": "Masquer les vus : le choix est maintenant propre à chaque profil, et vous suit sur le téléphone, la télévision et le site",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
