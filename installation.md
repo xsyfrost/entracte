@@ -98,20 +98,22 @@ Dans cette catégorie, l'onglet **En ligne** cherche des vidéos sur les platefo
 
 ![Vidéos en ligne dans Réglages](img/15-en-ligne.png)
 
-## La synchronisation : seedbox ou FTP / SFTP
+## Votre seedbox
 
-Dans **Réglages**, **Synchronisation**, cliquez sur **Connecter ma seedbox** :
+Dans **Réglages**, **Votre seedbox**, cliquez sur **Connecter ma seedbox** :
 
-![La synchronisation](img/16-synchronisation.png)
-
-<img src="img/17-nouvelle-source.png" alt="Le formulaire de la seedbox" width="420">
+<img src="img/17-nouvelle-source.png" alt="Les trois champs de la seedbox" width="420">
 
 1. **Adresse de ruTorrent** : copiez celle de votre navigateur (`https://…/rutorrent/`).
-2. **Identifiant** et **mot de passe** : ceux de la seedbox.
-3. **Votre dossier et étiquette** : par exemple votre prénom, si la seedbox est partagée. Seul dessus, laissez vide.
-4. Cliquez sur **Connecter**. Entracte cherche lui-même le protocole, le port et le dossier (jusqu'à une minute), puis affiche ce qu'il a trouvé.
+2. **Identifiant** et **mot de passe** : les mêmes que pour ouvrir ruTorrent.
+3. Cliquez sur **Tester la connexion**. Entracte se connecte, lit la liste des torrents et essaie de copier un morceau d'un vrai film. Si une étape échoue, il dit laquelle et quoi corriger.
+4. Choisissez votre **étiquette** (votre prénom, par exemple), ou **Tous** si vous êtes seul sur la seedbox, puis **Enregistrer**.
 
-Rien n'est enregistré si la connexion échoue. Votre hébergeur donne un port particulier, ou vous voulez copier un simple dossier FTP ? Ouvrez **Réglages avancés**.
+Aucun réglage FTP n'est nécessaire : les films passent par ruTorrent. Si votre hébergeur ne le permet pas, Entracte cherche seul un accès FTP ou SFTP, et ne vous demande l'adresse et le port que s'il ne trouve rien. Rien n'est enregistré tant que le test n'a pas réussi. Pour copier un simple dossier FTP, cliquez sur **J'ai un simple serveur FTP**.
+
+![La seedbox connectée](img/16-synchronisation.png)
+
+La connexion est vérifiée à chaque ouverture des réglages. Le bouton **Modifier** refait le même test.
 
 **Rien ne se copie tout seul.** Entracte ne prend que ce que vous choisissez dans la page **Seedbox**, ou le torrent que vous envoyez depuis Entracte : il est copié sur le NAS dès qu'il est fini, puis rangé. Vos torrents restent en partage sur la seedbox. Dans **Où ranger**, choisissez le dossier des Films, des Séries et des Documentaires.
 
@@ -182,9 +184,9 @@ Les boutons **Langue** et **Qualité** servent à trier la liste, par exemple po
   5. Dans le **Centre de paquets**, arrêtez Entracte, démarrez-le, puis enregistrez de nouveau la clé.
 
   Si l'erreur revient, regardez si un DNS est donné en IPv6 (**Réseau**, **Interface réseau**), ou si un filtre comme AdGuard, Pi-hole ou DNS Server bloque `c411.org`.
-- **Un téléchargement reste sur « Vers le NAS, 0 % »** : le NAS n'arrive pas à lire la seedbox. Le plus souvent, le protocole ne correspond pas au port. Dans **Réglages**, **Synchronisation**, **Modifier**, cliquez sur **Connecter** : Entracte retrouve seul le bon réglage. À la main, dans **Réglages avancés** : le port **21** va avec **FTPS** (ou FTP), le port **22** avec **SFTP**. Utilisez le test de connexion, enregistrez, puis relancez le téléchargement avec la flèche ronde **↻** à côté de lui, dans la page Seedbox. La **croix** le retire de la liste, sans rien supprimer sur la seedbox.
+- **Un téléchargement reste sur « Vers le NAS, 0 % »** : ouvrez **Réglages**, **Votre seedbox**, et cliquez sur **Vérifier** : Entracte dit ce qui ne va pas. Relancez ensuite le téléchargement avec la flèche ronde **↻** à côté de lui, dans la page Seedbox. La **croix** le retire de la liste, sans rien supprimer sur la seedbox.
 - **« C411 bloque la connexion de ce NAS »** : C411 refuse la connexion avant même de regarder la clé. Réessayez plus tard.
-- **« Aucune seedbox active »** : réglez d'abord la seedbox dans **Réglages**, **Synchronisation**.
+- **« Aucune seedbox »** : réglez d'abord la seedbox dans **Réglages**, **Votre seedbox**.
 - **La recherche met quelques secondes** : c'est normal, C411 n'accepte que 15 recherches par minute.
 
 ## Regarder depuis l'extérieur
