@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.45-0083",
+   "version": "1.2.46-0084",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.45/entracte-x86_64-1.2.45-0083.spk",
-   "size": 138588160,
-   "md5": "9e2ff78873df5ec6ebabc14d27a926c0",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.46/entracte-x86_64-1.2.46-0084.spk",
+   "size": 138629120,
+   "md5": "cef6682b68462a3876fc5ab6492c11e0",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Seedbox : les torrents envoyés vont dans le dossier choisi, même quand ruTorrent ne range pas tout seul\n Un rapatriement coupé par un redémarrage ou une connexion figée reprend tout seul\n Une seedbox injoignable est signalée dans la bande En cours\n Clé C411 : collage nettoyé et message d'erreur plus clair\n Guide d'installation mis à jour",
+   "changelog": "Plus aucune copie automatique : seulement ce que vous choisissez\n Relancer, retirer ou arrêter un téléchargement, même en cours, et échecs signalés\n La bibliothèque se met à jour toute seule sur tous les écrans, avec un bouton Actualiser\n Titres déjà vus à la fin, et masquables\n Choix des personnes qui voient chaque dossier\n Diagnostic à copier en un clic\n C411 : erreurs de connexion expliquées\n Guide mis à jour",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
