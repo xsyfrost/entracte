@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.49-0087",
+   "version": "1.2.50-0088",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.49/entracte-armv8-1.2.49-0087.spk",
-   "size": 105533440,
-   "md5": "f21ddcf0bffa5938c034e707799107c6",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.50/entracte-armv8-1.2.50-0088.spk",
+   "size": 105564160,
+   "md5": "53c0de94e9b540cb127984bef3471284",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Masquer les vus : le choix est maintenant propre à chaque profil, et vous suit sur le téléphone, la télévision et le site",
+   "changelog": "Avatars : 181 personnages de films, de séries et de dessins animés au choix pour chaque profil\n Mise à jour du NAS proposée et affichée à l'écran dès l'ouverture\n Vitesse des copies notée dans le rapport de diagnostic",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
