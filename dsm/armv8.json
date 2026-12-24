@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.44-0082",
+   "version": "1.2.45-0083",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.44/entracte-armv8-1.2.44-0082.spk",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.45/entracte-armv8-1.2.45-0083.spk",
    "size": 105349120,
-   "md5": "e3b1ed0a2b4495ef89842eae1642b253",
+   "md5": "0bc96aa5ee758a8ddc6c067faa2d5e4c",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Invitations sûres : foyer, validation des appareils, ajouter sa télé, Qui regarde ?, lien cliquable",
+   "changelog": "Seedbox : les torrents envoyés vont dans le dossier choisi, même quand ruTorrent ne range pas tout seul\n Un rapatriement coupé par un redémarrage ou une connexion figée reprend tout seul\n Une seedbox injoignable est signalée dans la bande En cours\n Clé C411 : collage nettoyé et message d'erreur plus clair\n Guide d'installation mis à jour",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
