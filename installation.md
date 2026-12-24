@@ -106,10 +106,12 @@ Dans **Réglages**, **Synchronisation**, **Ajouter un serveur**, choisissez le t
 
 <img src="img/17-nouvelle-source.png" alt="Le formulaire d'une nouvelle source" width="420">
 
-- **Seedbox ruTorrent (conseillé)** : l'adresse de ruTorrent (`https://…/rutorrent/`), puis les identifiants SFTP de la seedbox (ceux de ruTorrent sont souvent les mêmes). Entracte demande à ruTorrent toutes les 15 secondes où en sont les téléchargements : un torrent terminé est rapatrié **aussitôt**. Pour ne prendre que vos torrents sur une seedbox partagée, mettez-leur une **étiquette** dans ruTorrent (par exemple votre prénom) et indiquez-la dans **Étiquettes à prendre** ; le **dossier à surveiller** limite aussi ce qui est pris. Pendant un téléchargement, sa progression s'affiche dans Entracte.
-- **Serveur FTP ou SFTP** : Entracte regarde chaque minute (connexion gardée ouverte) et prend un fichier une minute après sa dernière écriture.
+- **Seedbox ruTorrent (conseillé)** : l'adresse de ruTorrent (`https://…/rutorrent/`), puis les identifiants FTP de la seedbox (ceux de ruTorrent sont souvent les mêmes). Protocole **FTPS** et port **21** le plus souvent, ou **SFTP** et port **22**. Indiquez votre **étiquette** ruTorrent (par exemple votre prénom) si la seedbox est partagée.
+- **Serveur FTP ou SFTP** : un simple dossier, copié en entier quand vous cliquez sur **Tout récupérer**.
 
-Dans les deux cas, Entracte ne fait que lire le serveur (il n'y supprime, n'y renomme et n'y dépose jamais rien), ne rapatrie chaque vidéo qu'une fois, puis la range seule. Dans **Où ranger**, choisissez le dossier des Films, des Séries et des Documentaires. Entracte doit avoir le droit d'écrire dans ces dossiers (voir « pas le droit de lire » plus haut, et cochez Lecture/Écriture).
+**Rien ne se copie tout seul.** Entracte ne prend que ce que vous choisissez dans la page **Seedbox**, ou le torrent que vous envoyez depuis Entracte : il est copié sur le NAS dès qu'il est fini, puis rangé. Vos torrents restent en partage sur la seedbox. Dans **Où ranger**, choisissez le dossier des Films, des Séries et des Documentaires.
+
+Dans la bande **En cours**, la flèche **↻** relance un téléchargement et la **croix** l'arrête et le retire, même en cours. Rien n'est supprimé sur la seedbox.
 
 ## Ce soir : trouver quoi regarder
 
@@ -176,6 +178,7 @@ Les boutons **Langue** et **Qualité** servent à trier la liste, par exemple po
   5. Dans le **Centre de paquets**, arrêtez Entracte, démarrez-le, puis enregistrez de nouveau la clé.
 
   Si l'erreur revient, regardez si un DNS est donné en IPv6 (**Réseau**, **Interface réseau**), ou si un filtre comme AdGuard, Pi-hole ou DNS Server bloque `c411.org`.
+- **Un téléchargement reste sur « Vers le NAS, 0 % »** : le NAS n'arrive pas à lire la seedbox. Le plus souvent, le protocole ne correspond pas au port. Dans **Réglages**, **Synchronisation**, modifiez la seedbox : le port **21** va avec **FTPS** (ou FTP), le port **22** avec **SFTP**. Utilisez le test de connexion, enregistrez, puis relancez le téléchargement avec la flèche ronde **↻** à côté de lui, dans la page Seedbox. La **croix** le retire de la liste, sans rien supprimer sur la seedbox.
 - **« C411 bloque la connexion de ce NAS »** : C411 refuse la connexion avant même de regarder la clé. Réessayez plus tard.
 - **« Aucune seedbox active »** : réglez d'abord la seedbox dans **Réglages**, **Synchronisation**.
 - **La recherche met quelques secondes** : c'est normal, C411 n'accepte que 15 recherches par minute.
@@ -216,6 +219,8 @@ Ouvrir Entracte, rien d'autre : il bascule seul sur le tunnel et s'ouvre à l'em
 
 ## En cas de souci
 
+- **Pour demander de l'aide** : **Réglages**, **Diagnostic**, **Copier le rapport**, puis collez-le dans un message. Les mots de passe et les clés sont masqués.
+- **Un film ajouté ou supprimé à la main n'est pas à jour** : cliquez sur la flèche ronde en haut de la page. Entracte vérifie aussi ses dossiers à chaque page affichée.
 - **Entracte ne démarre pas** : Centre de paquets, Entracte, **Journal**. Envoyez ce qui s'affiche à la personne qui vous a installé Entracte.
 - **Pas d'affiches** : vérifiez la clé TMDB dans l'assistant.
 - **La vidéo saccade dans le navigateur** : utilisez l'application Android, qui lit tous les formats sans conversion.
