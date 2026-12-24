@@ -168,6 +168,15 @@ Les boutons **Langue** et **Qualité** servent à trier la liste, par exemple po
 ### En cas de souci
 
 - **« C411 refuse cette clé »** : la clé est incomplète, ou elle n'a pas la case Torznab/RSS. Recréez-en une sur la page [Intégrations](https://c411.org/user/integrations).
+- **« C411 injoignable »**, avec « certificate is valid for synology, not c411.org » ou « le DNS de ce NAS envoie c411.org vers une autre machine » : la clé n'est pas en cause. Le DNS utilisé par le NAS (souvent celui du fournisseur d'accès) n'indique pas la bonne adresse pour C411. Pour le changer :
+  1. Dans DSM, ouvrez **Panneau de configuration**, **Réseau**, onglet **Général**.
+  2. Notez les serveurs DNS actuels, pour pouvoir y revenir.
+  3. Cochez **Configurer manuellement le serveur DNS**, puis mettez `1.1.1.1` en DNS préféré et `8.8.8.8` en DNS alternatif.
+  4. Cliquez sur **Appliquer**.
+  5. Dans le **Centre de paquets**, arrêtez Entracte, démarrez-le, puis enregistrez de nouveau la clé.
+
+  Si l'erreur revient, regardez si un DNS est donné en IPv6 (**Réseau**, **Interface réseau**), ou si un filtre comme AdGuard, Pi-hole ou DNS Server bloque `c411.org`.
+- **« C411 bloque la connexion de ce NAS »** : C411 refuse la connexion avant même de regarder la clé. Réessayez plus tard.
 - **« Aucune seedbox active »** : réglez d'abord la seedbox dans **Réglages**, **Synchronisation**.
 - **La recherche met quelques secondes** : c'est normal, C411 n'accepte que 15 recherches par minute.
 
