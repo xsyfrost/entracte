@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.51-0089",
+   "version": "1.2.52-0090",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.51/entracte-x86_64-1.2.51-0089.spk",
-   "size": 139386880,
-   "md5": "1e943fa3277eb67b55de839401338051",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.52/entracte-x86_64-1.2.52-0090.spk",
+   "size": 139397120,
+   "md5": "099775549d056c047d276d6d131360d2",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Réglages en onglets : dossiers et utilisateurs, partages, APIs, système, mon profil\n APIs : un bloc par service avec son état, clés vérifiées tous les jours et bandeau À régler\n Un interrupteur pour couper tout accès depuis l'extérieur, sans rien effacer\n Dossiers en couleurs avec 102 pictos au choix, et ce que voit chaque personne\n C411 : le dossier d'arrivée et les personnes qui y auront accès, avec un bouton Changer\n Les dessins animés pris sur C411 vont dans le bon dossier\n Épisodes qui te manquent, sur l'accueil des administrateurs\n VF ou VOSTFR en premier, et langues retenues d'un épisode à l'autre, par profil\n MyEpisodes : les épisodes vus, dans les deux sens\n La page Ce soir peut changer de nom",
+   "changelog": "APIs : un test se voit, avec une roue puis le résultat écrit dans le bloc\n MyEpisodes se teste aussi\n Dossiers : changer l'emplacement d'un dossier sans perdre les fiches ni l'avancement\n Le nom de la page Ce soir se règle dans Dossiers et utilisateurs",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
