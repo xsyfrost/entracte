@@ -81,6 +81,10 @@ Cliquez sur l'icône Entracte.
 
 Un dossier partagé créé après l'installation peut être signalé « pas le droit de lire » : **Panneau de configuration**, **Dossier partagé**, le dossier concerné, **Modifier**, **Autorisations**. Dans la liste en haut, choisissez **Utilisateur système interne**, puis cochez **Lecture/Écriture** pour **entracte**.
 
+Les mêmes réglages sont dans l'application, sur téléphone et sur télévision : touchez votre visage en haut à droite, puis **Réglages**.
+
+Pour accélérer ou ralentir une vidéo : pendant la lecture, le bouton **Vitesse** (de 0,5× à 2×, par pas de 0,05). Votre choix est gardé pour les vidéos suivantes, sur tous vos appareils.
+
 Pour changer un dossier d'emplacement : **Réglages**, onglet **Dossiers et utilisateurs**, le crayon du dossier, puis **Changer**. Les vidéos retrouvées au nouvel endroit gardent leur fiche et l'avancement de chacun.
 
 ## La catégorie réservée (films pour adultes)
