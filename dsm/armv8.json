@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.50-0088",
+   "version": "1.2.51-0089",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.50/entracte-armv8-1.2.50-0088.spk",
-   "size": 105564160,
-   "md5": "53c0de94e9b540cb127984bef3471284",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.51/entracte-armv8-1.2.51-0089.spk",
+   "size": 106137600,
+   "md5": "d7acd04063e062e959bacbf376435ee9",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Avatars : 181 personnages de films, de séries et de dessins animés au choix pour chaque profil\n Mise à jour du NAS proposée et affichée à l'écran dès l'ouverture\n Vitesse des copies notée dans le rapport de diagnostic",
+   "changelog": "Réglages en onglets : dossiers et utilisateurs, partages, APIs, système, mon profil\n APIs : un bloc par service avec son état, clés vérifiées tous les jours et bandeau À régler\n Un interrupteur pour couper tout accès depuis l'extérieur, sans rien effacer\n Dossiers en couleurs avec 102 pictos au choix, et ce que voit chaque personne\n C411 : le dossier d'arrivée et les personnes qui y auront accès, avec un bouton Changer\n Les dessins animés pris sur C411 vont dans le bon dossier\n Épisodes qui te manquent, sur l'accueil des administrateurs\n VF ou VOSTFR en premier, et langues retenues d'un épisode à l'autre, par profil\n MyEpisodes : les épisodes vus, dans les deux sens\n La page Ce soir peut changer de nom",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
