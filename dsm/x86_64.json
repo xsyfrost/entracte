@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.52-0090",
+   "version": "1.2.53-0091",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.52/entracte-x86_64-1.2.52-0090.spk",
-   "size": 139397120,
-   "md5": "099775549d056c047d276d6d131360d2",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.53/entracte-x86_64-1.2.53-0091.spk",
+   "size": 139509760,
+   "md5": "16d75c349d3325954cea2c5af3bf0761",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "APIs : un test se voit, avec une roue puis le résultat écrit dans le bloc\n MyEpisodes se teste aussi\n Dossiers : changer l'emplacement d'un dossier sans perdre les fiches ni l'avancement\n Le nom de la page Ce soir se règle dans Dossiers et utilisateurs",
+   "changelog": "Tous les réglages dans l'application, sur téléphone et télévision\n Vitesse de lecture réglable, retenue par profil\n Taille des sous-titres réglable dans l'application\n Lecteur plus facile à la télécommande",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
