@@ -81,6 +81,8 @@ Cliquez sur l'icône Entracte.
 
 Un dossier partagé créé après l'installation peut être signalé « pas le droit de lire » : **Panneau de configuration**, **Dossier partagé**, le dossier concerné, **Modifier**, **Autorisations**. Dans la liste en haut, choisissez **Utilisateur système interne**, puis cochez **Lecture/Écriture** pour **entracte**.
 
+Pour changer un dossier d'emplacement : **Réglages**, onglet **Dossiers et utilisateurs**, le crayon du dossier, puis **Changer**. Les vidéos retrouvées au nouvel endroit gardent leur fiche et l'avancement de chacun.
+
 ## La catégorie réservée (films pour adultes)
 
 Elle n'apparaît jamais sur l'accueil, dans « Reprendre » ni dans la recherche, et TMDB n'est jamais interrogé pour ses fichiers. Changez son **code à 4 chiffres** (0000 au départ) dans **Réglages**, onglet **Dossiers et utilisateurs**.
