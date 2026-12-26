@@ -50,7 +50,7 @@ Sans la source (installation à la main) : sur https://github.com/xsyfrost/entra
 
 Plus rien à faire. Dès que vous ouvrez Entracte (site, téléphone ou télévision), et sinon toutes les heures, le NAS regarde s'il existe une nouvelle version, la télécharge et l'installe tout seul, jamais pendant une lecture ou une copie. Le Centre de paquets sert de secours et peut afficher un numéro plus ancien : le bon est dans **Réglages**, **5. Mises à jour**, où l'on peut aussi couper cette mise à jour automatique. Les téléphones proposent leur mise à jour à l'ouverture, et les télévisions installées depuis le NAS sont mises à jour sans rien toucher (jamais pendant qu'on regarde).
 
-Dans Entracte, **Réglages**, **Installation**, étape **Mises à jour** : la version installée, la dernière publiée, les fichiers à télécharger (paquet du NAS, application Android) et les trois réglages ci-dessus, cochés en vert dès qu'ils sont faits.
+Dans Entracte, **Réglages**, onglet **Système**, bloc **Mises à jour** : la version installée, la dernière publiée, les fichiers à télécharger (paquet du NAS, application Android) et, sous **Par le Centre de paquets de DSM, en secours**, les trois réglages ci-dessus, cochés en vert dès qu'ils sont faits.
 
 ## 4. Premier lancement
 
@@ -74,8 +74,8 @@ Cliquez sur l'icône Entracte.
 
    ![L'accueil, une fois la bibliothèque prête](img/11-accueil.jpg)
 4. Ensuite, dans **Réglages** (rond avec votre initiale, en haut à droite) :
-   - **Installation**, étape **Applications** : le QR code installe l'application sur les téléphones Android. Pour une Android TV ou une Shield, l'application **Downloader** avec l'adresse affichée, ou **Rechercher ma télévision** pour que le NAS l'installe et la tienne à jour.
-   - **Installation**, étape **Mises à jour** : les trois réglages de l'étape 1 doivent être cochés en vert.
+   - Onglet **Système**, bloc **Applications**, **Installer l'application sur un appareil** : le QR code installe l'application sur les téléphones Android. Pour une Android TV ou une Shield, l'application **Downloader** avec l'adresse affichée, ou **Rechercher ma télévision** pour que le NAS l'installe et la tienne à jour.
+   - Onglet **Système**, bloc **Mises à jour**, **Par le Centre de paquets de DSM, en secours** : les trois réglages de l'étape 1 doivent être cochés en vert.
 
      ![L'étape Mises à jour](img/12-mises-a-jour.png)
 
@@ -83,24 +83,24 @@ Un dossier partagé créé après l'installation peut être signalé « pas le d
 
 ## La catégorie réservée (films pour adultes)
 
-Elle n'apparaît jamais sur l'accueil, dans « Reprendre » ni dans la recherche, et TMDB n'est jamais interrogé pour ses fichiers. Changez son **code à 4 chiffres** (0000 au départ) dans **Réglages**.
+Elle n'apparaît jamais sur l'accueil, dans « Reprendre » ni dans la recherche, et TMDB n'est jamais interrogé pour ses fichiers. Changez son **code à 4 chiffres** (0000 au départ) dans **Réglages**, onglet **Dossiers et utilisateurs**.
 
 ![Le code des catégories réservées](img/14-code.png)
 
-Chaque profil choisit, dans **Réglages**, puis **Catégories**, comment la voir :
+Chaque profil choisit, dans **Réglages**, onglet **Mon profil**, bloc **Mon menu**, comment la voir :
 - **Masquée** : elle n'existe pas pour ce profil.
 - **Dans le menu** : avec le code à l'ouverture (profils administrateurs).
 - **Discrète** : rien n'apparaît nulle part. Pour la faire apparaître : **5 appuis rapides sur le logo** Entracte (sur la télévision, 5 appuis sur OK quand le logo est sélectionné), ou un appui long sur le logo, ou le code tapé dans la recherche (site web), puis le code. Le code ne vous emmène nulle part : il ajoute seulement l'onglet de la catégorie dans la barre du haut. Pour la refermer, entrez dedans et choisissez **Masquer**. Un mauvais code ne montre rien.
 
   ![Les catégories dans Réglages](img/13-reglages-categories.png)
 
-Dans cette catégorie, l'onglet **En ligne** cherche des vidéos sur les plateformes activées dans **Réglages**, **Vidéos en ligne**, toutes à la fois, avec favoris et vidéos déjà vues. Dans l'application, la lecture se fait sans publicité ni fenêtre surgissante.
+Dans cette catégorie, l'onglet **En ligne** cherche des vidéos sur les plateformes activées dans **Réglages**, onglet **APIs**, bloc **Vidéos en ligne**, toutes à la fois, avec favoris et vidéos déjà vues. Dans l'application, la lecture se fait sans publicité ni fenêtre surgissante.
 
 ![Vidéos en ligne dans Réglages](img/15-en-ligne.png)
 
 ## Votre seedbox
 
-Dans **Réglages**, **Votre seedbox**, cliquez sur **Connecter ma seedbox** :
+Dans **Réglages**, onglet **APIs**, bloc **Seedbox**, cliquez sur **Relier ma seedbox**, puis sur **Connecter ma seedbox** :
 
 <img src="img/17-nouvelle-source.png" alt="Les trois champs de la seedbox" width="420">
 
@@ -133,7 +133,7 @@ Pour garder une recherche, cliquez sur **+ Enregistrer cette recherche** : elle 
 
 ## Chercher et télécharger sur C411
 
-Entracte peut chercher un film, une série ou un documentaire sur [C411](https://c411.org/), puis l'envoyer à votre seedbox en un clic. Il vous faut un compte C411 et une seedbox déjà réglée (voir [La synchronisation](#la-synchronisation--seedbox-ou-ftp--sftp) ci-dessus).
+Entracte peut chercher un film, une série ou un documentaire sur [C411](https://c411.org/), puis l'envoyer à votre seedbox en un clic. Il vous faut un compte C411 et une seedbox déjà réglée (voir [Votre seedbox](#votre-seedbox) ci-dessus).
 
 ### Étape 1 : créer votre clé C411 (une seule fois)
 
@@ -184,10 +184,27 @@ Les boutons **Langue** et **Qualité** servent à trier la liste, par exemple po
   5. Dans le **Centre de paquets**, arrêtez Entracte, démarrez-le, puis enregistrez de nouveau la clé.
 
   Si l'erreur revient, regardez si un DNS est donné en IPv6 (**Réseau**, **Interface réseau**), ou si un filtre comme AdGuard, Pi-hole ou DNS Server bloque `c411.org`.
-- **Un téléchargement reste sur « Vers le NAS, 0 % »** : ouvrez **Réglages**, **Votre seedbox**, et cliquez sur **Vérifier** : Entracte dit ce qui ne va pas. Relancez ensuite le téléchargement avec la flèche ronde **↻** à côté de lui, dans la page Seedbox. La **croix** le retire de la liste, sans rien supprimer sur la seedbox.
+- **Un téléchargement reste sur « Vers le NAS, 0 % »** : ouvrez **Réglages**, onglet **APIs**, bloc **Seedbox**, et cliquez sur **Tester** : Entracte dit ce qui ne va pas. Relancez ensuite le téléchargement avec la flèche ronde **↻** à côté de lui, dans la page Seedbox. La **croix** le retire de la liste, sans rien supprimer sur la seedbox.
 - **« C411 bloque la connexion de ce NAS »** : C411 refuse la connexion avant même de regarder la clé. Réessayez plus tard.
-- **« Aucune seedbox »** : réglez d'abord la seedbox dans **Réglages**, **Votre seedbox**.
+- **« Aucune seedbox »** : réglez d'abord la seedbox dans **Réglages**, onglet **APIs**, bloc **Seedbox**.
 - **La recherche met quelques secondes** : c'est normal, C411 n'accepte que 15 recherches par minute.
+
+## Relier MyEpisodes
+
+Facultatif. Si vous suivez vos séries sur [MyEpisodes](https://www.myepisodes.com/), Entracte garde les deux d'accord : un épisode vu dans Entracte est coché sur MyEpisodes, et un épisode coché là-bas devient vu ici. Chaque profil relie son propre compte ; les invités ne sont pas concernés.
+
+1. Connectez-vous à MyEpisodes, puis ouvrez la page des **[clés d'API](https://www.myepisodes.com/account/apikeys/)**.
+2. Créez une clé avec les droits **read et write** (lecture et écriture). Avec la lecture seule, Entracte refuse la clé : il ne pourrait pas cocher vos épisodes.
+3. Copiez la clé : elle commence par `myeps_`.
+4. Dans Entracte, ouvrez **Réglages**, onglet **APIs**, bloc **MyEpisodes**, **Relier mon compte** (ou **Mon profil** pour un profil non administrateur), collez la clé et cliquez sur **Vérifier et enregistrer**.
+
+Au départ, les deux historiques sont réunis : un épisode vu d'un côté devient vu des deux, et rien n'est décoché. Ensuite, ce que vous regardez dans Entracte part en quelques secondes, et ce que vous cochez sur MyEpisodes arrive en 15 minutes au plus. **Vérifier maintenant** évite d'attendre.
+
+> Gardez cette clé pour vous : elle permet de modifier votre compte MyEpisodes. Elle reste sur le NAS. **Débrancher** arrête la synchronisation sans rien effacer, ni ici ni là-bas.
+
+- **« MyEpisodes refuse la clé »** : elle est incomplète ou a été supprimée. Créez-en une autre.
+- **« Cette clé ne permet que la lecture »** : créez-en une avec **read et write**.
+- **Séries non trouvées** : la liste est affichée dans le bloc. Elles restent suivies dans Entracte seulement.
 
 ## Regarder depuis l'extérieur
 
@@ -213,19 +230,20 @@ C'est le cas quand le Wi-Fi vient d'un routeur séparé (ASUS, TP-Link…) branc
 Entracte repère ce cas et le signale dans *Réglages › Accès de l'extérieur*.
 
 ### 4. Dans l'appli, à la maison
-Ouvrir Entracte une fois en Wi-Fi. Le téléphone s'appaire tout seul avec le NAS et retient son adresse sur Internet. Il apparaît dans *Réglages › Regarder depuis l'extérieur*.
+Ouvrir Entracte une fois en Wi-Fi. Le téléphone s'appaire tout seul avec le NAS et retient son adresse sur Internet. Il apparaît dans *Réglages › Partages*.
 
 ### 5. Dehors
 Ouvrir Entracte, rien d'autre : il bascule seul sur le tunnel et s'ouvre à l'empreinte (ou au code du téléphone). L'accès de l'extérieur se fait par l'appli ; un navigateur ne peut pas l'utiliser.
 
 ### Bon à savoir
 - **Sécurité** : le port ouvert ne répond qu'aux appareils appairés. Pour le reste d'Internet, il n'y a rien à cet endroit.
-- **Appareil perdu** : *Réglages › Regarder depuis l'extérieur*, bouton *Retirer*. Il ne peut plus se connecter.
+- **Appareil perdu** : *Réglages › Partages*, bouton *Retirer*. Il ne peut plus se connecter.
+- **Tout couper** : *Réglages › Partages*, interrupteur *Accès extérieur*, depuis la maison. Rien n'est effacé : rallumé, tout remarche comme avant.
 - **Si l'adresse de la box change** (rare, et jamais avec une adresse fixe) : l'appli le dit dehors. Il suffit de l'ouvrir une fois en Wi-Fi à la maison pour qu'elle reprenne la nouvelle adresse.
 
 ## En cas de souci
 
-- **Pour demander de l'aide** : **Réglages**, **Diagnostic**, **Copier le rapport**, puis collez-le dans un message. Les mots de passe et les clés sont masqués.
+- **Pour demander de l'aide** : **Réglages**, onglet **Système**, **Copier le rapport**, puis collez-le dans un message. Les mots de passe et les clés sont masqués.
 - **Un film ajouté ou supprimé à la main n'est pas à jour** : cliquez sur la flèche ronde en haut de la page. Entracte vérifie aussi ses dossiers à chaque page affichée.
 - **Entracte ne démarre pas** : Centre de paquets, Entracte, **Journal**. Envoyez ce qui s'affiche à la personne qui vous a installé Entracte.
 - **Pas d'affiches** : vérifiez la clé TMDB dans l'assistant.
