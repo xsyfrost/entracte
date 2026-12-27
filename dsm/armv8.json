@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.54-0092",
+   "version": "1.2.55-0093",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.54/entracte-armv8-1.2.54-0092.spk",
-   "size": 106260480,
-   "md5": "261530755433f8d570bf5a1b2b66c27d",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.55/entracte-armv8-1.2.55-0093.spk",
+   "size": 106424320,
+   "md5": "fba732c87f674b28160321b4153f353f",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Vitesse de lecture plus fluide sur télévision : l'image est dessinée à la taille de l'écran, et le son allégé\n Le son au démarrage et la taille des sous-titres suivent votre profil sur tous vos appareils\n Barre de lecture précise au doigt : un seul saut, au lâcher, avec l'heure visée\n La progression ne se perd plus (retour en arrière après la fin, réseau coupé, appli quittée, épisodes enchaînés)\n Un seul Films et une seule Séries dans le menu : le nom des dossiers reste dans les Réglages\n Ajouter ou modifier un dossier dans une seule fenêtre, personnes et Adulte compris\n Entracte s'installe sans accès aux dossiers partagés : vous ouvrez seulement ceux de vos vidéos",
+   "changelog": "Une seule page « Dossiers et utilisateurs » : les personnes à gauche, tout ce qui les concerne à droite, à la maison comme dehors\n Un dossier par défaut pour chaque personne : ce qu'elle télécharge arrive chez elle\n Code à chiffres facultatif pour chaque profil\n Limites de volume et d'appareils désactivables, toujours comptées\n Les trop gros fichiers de C411 peuvent être masqués, pour tous ou par personne\n Sauts dans les films bien plus rapides dans l'application\n Accueil, listes et fiches bien plus rapides\n Dossiers à ranger par glisser-déposer ou avec les flèches\n Nouveaux avatars\n Changements visibles aussitôt sur tous les appareils\n Nouveau son de démarrage, réglé une fois pour toute la maison",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
