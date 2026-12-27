@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.61-0099",
+   "version": "1.2.62-0100",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.61/entracte-armv8-1.2.61-0099.spk",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.62/entracte-armv8-1.2.62-0100.spk",
    "size": 106434560,
-   "md5": "eb5b2ea42220069e72d5df85714600d2",
+   "md5": "8dc184de585ab9b98749d038bdd926ec",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Avance rapide : images prêtes dès l'arrivée d'un film, et plus de rond de chargement\nTéléphone Android : mouvements plus fluides",
+   "changelog": "Navigateur : le son n'est plus décalé dans Chrome et Brave\nAccueil : la flèche du bas n'est plus bloquée\nAvance rapide : les images du film en plein écran",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
