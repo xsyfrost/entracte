@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.59-0097",
+   "version": "1.2.60-0098",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.59/entracte-armv8-1.2.59-0097.spk",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.60/entracte-armv8-1.2.60-0098.spk",
    "size": 106434560,
-   "md5": "f3811d428468677e1ed00936a493b99e",
+   "md5": "c2ea4468d05efd462d6399467b51e50b",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Bouton « Depuis le début » dans le lecteur et sur l'accueil",
+   "changelog": "Shield : la télévision s'accorde au film, mouvements plus fluides\nAvance rapide : les images du film défilent\nNouvelle musique d'ouverture, réglable",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
