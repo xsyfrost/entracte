@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.55-0093",
+   "version": "1.2.56-0094",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.55/entracte-x86_64-1.2.55-0093.spk",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.56/entracte-x86_64-1.2.56-0094.spk",
    "size": 139683840,
-   "md5": "a1c7f5fcad328fd625c71161b3977182",
+   "md5": "e88c524e7f52caf9af3d1283e2dfeb68",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Une seule page « Dossiers et utilisateurs » : les personnes à gauche, tout ce qui les concerne à droite, à la maison comme dehors\n Un dossier par défaut pour chaque personne : ce qu'elle télécharge arrive chez elle\n Code à chiffres facultatif pour chaque profil\n Limites de volume et d'appareils désactivables, toujours comptées\n Les trop gros fichiers de C411 peuvent être masqués, pour tous ou par personne\n Sauts dans les films bien plus rapides dans l'application\n Accueil, listes et fiches bien plus rapides\n Dossiers à ranger par glisser-déposer ou avec les flèches\n Nouveaux avatars\n Changements visibles aussitôt sur tous les appareils\n Nouveau son de démarrage, réglé une fois pour toute la maison",
+   "changelog": "Le nouveau son de démarrage remplace bien l'ancien sur les appareils déjà installés",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
