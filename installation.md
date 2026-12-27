@@ -37,10 +37,14 @@ Dans DSM, ouvrez le **Centre de paquets**, puis **Paramètres** :
 2. Acceptez l'avertissement « développeurs tiers ».
 
    ![L'avertissement développeurs tiers](img/05-avertissement.png)
-3. L'écran **Accès à vos vidéos** annonce ce que DSM va faire : donner à Entracte, et à lui seul, la lecture et l'écriture sur vos dossiers partagés (la liste est affichée ; vos dossiers personnels « homes » restent fermés). La lecture sert à trouver vos films et séries, l'écriture uniquement à ranger ce que la synchronisation rapatrie. Rien à régler dans les Autorisations : cliquez sur **Suivant**, puis **Terminé**.
+3. L'écran **Accès à vos vidéos** rappelle qu'Entracte s'installe sans aucun accès à vos dossiers partagés. Cliquez sur **Suivant**, puis **Terminé**.
 
    ![Entracte installé](img/06-installe.png)
 4. Ouvrez le **menu principal** de DSM : l'icône Entracte y est. DSM ne place jamais une application sur le bureau tout seul : faites glisser l'icône du menu jusqu'au bureau.
+
+5. Ouvrez à Entracte le dossier de vos vidéos, et seulement celui-là : **Panneau de configuration**, **Dossier partagé**, le dossier concerné, **Modifier**, **Autorisations**. Dans la liste en haut, choisissez **Utilisateur système interne**, puis cochez **Lecture/Écriture** pour **entracte**. L'écriture sert à ranger les téléchargements ; pour seulement regarder, **Lecture seule** suffit.
+
+Installé avant la 1.2.54 ? Entracte avait reçu l'accès à tous vos dossiers partagés, et la mise à jour ne le retire pas. Au même endroit, décochez **entracte** sur les dossiers qui ne contiennent pas de vidéos.
 
 DSM donne lui-même à Entracte l'accès à la puce vidéo du NAS, s'il en a une.
 
@@ -60,7 +64,7 @@ Cliquez sur l'icône Entracte.
 
    ![L'écran de bienvenue](img/07-bienvenue.png)
 2. **Configuration**, en trois étapes :
-   - **Recherche de vos vidéos** : Entracte parcourt vos dossiers partagés (30 secondes au plus ; **Arrêter et choisir moi-même** pour aller plus vite).
+   - **Recherche de vos vidéos** : Entracte parcourt les dossiers partagés que vous lui avez ouverts (30 secondes au plus ; **Arrêter et choisir moi-même** pour aller plus vite).
 
      ![La recherche de vos vidéos](img/08-recherche.png)
    - **Vos catégories** : Films, Séries, Documentaires et Adulte. Vérifiez les dossiers proposés, ou **Choisir le dossier**. Documentaires et Adulte sont facultatives.
@@ -79,13 +83,15 @@ Cliquez sur l'icône Entracte.
 
      ![L'étape Mises à jour](img/12-mises-a-jour.png)
 
-Un dossier partagé créé après l'installation peut être signalé « pas le droit de lire » : **Panneau de configuration**, **Dossier partagé**, le dossier concerné, **Modifier**, **Autorisations**. Dans la liste en haut, choisissez **Utilisateur système interne**, puis cochez **Lecture/Écriture** pour **entracte**.
+Un dossier partagé marqué « Accès à donner » : ouvrez-le à Entracte dans DSM, comme à l'étape 5 de l'installation.
+
+Ajouter un dossier : **Réglages**, onglet **Dossiers et utilisateurs**, **Ajouter un dossier**. Choisissez-le, et Entracte devine son contenu, son nom et son picto ; tout se règle dans la même fenêtre, personnes comprises. Le nom du dossier ne sert que dans les Réglages et pour ranger les téléchargements : à l'affichage, il n'y a qu'un seul **Films**, une seule **Séries**, et chacun y trouve les dossiers auxquels il a droit.
 
 Les mêmes réglages sont dans l'application, sur téléphone et sur télévision : touchez votre visage en haut à droite, puis **Réglages**.
 
 Pour accélérer ou ralentir une vidéo : pendant la lecture, le bouton **Vitesse** (de 0,5× à 2×, par pas de 0,05). Votre choix est gardé pour les vidéos suivantes, sur tous vos appareils.
 
-Pour changer un dossier d'emplacement : **Réglages**, onglet **Dossiers et utilisateurs**, le crayon du dossier, puis **Changer**. Les vidéos retrouvées au nouvel endroit gardent leur fiche et l'avancement de chacun.
+Pour changer un dossier d'emplacement : **Réglages**, onglet **Dossiers et utilisateurs**, le crayon du dossier, **Changer**, puis **Enregistrer**. Les vidéos retrouvées au nouvel endroit gardent leur fiche et l'avancement de chacun.
 
 ## La catégorie réservée (films pour adultes)
 
