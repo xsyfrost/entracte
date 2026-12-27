@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.53-0091",
+   "version": "1.2.54-0092",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.53/entracte-x86_64-1.2.53-0091.spk",
-   "size": 139509760,
-   "md5": "16d75c349d3325954cea2c5af3bf0761",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.54/entracte-x86_64-1.2.54-0092.spk",
+   "size": 139520000,
+   "md5": "14f823371cfe6441f57563aee0681950",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Tous les réglages dans l'application, sur téléphone et télévision\n Vitesse de lecture réglable, retenue par profil\n Taille des sous-titres réglable dans l'application\n Lecteur plus facile à la télécommande",
+   "changelog": "Vitesse de lecture plus fluide sur télévision : l'image est dessinée à la taille de l'écran, et le son allégé\n Le son au démarrage et la taille des sous-titres suivent votre profil sur tous vos appareils\n Barre de lecture précise au doigt : un seul saut, au lâcher, avec l'heure visée\n La progression ne se perd plus (retour en arrière après la fin, réseau coupé, appli quittée, épisodes enchaînés)\n Un seul Films et une seule Séries dans le menu : le nom des dossiers reste dans les Réglages\n Ajouter ou modifier un dossier dans une seule fenêtre, personnes et Adulte compris\n Entracte s'installe sans accès aux dossiers partagés : vous ouvrez seulement ceux de vos vidéos",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
