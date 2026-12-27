@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.56-0094",
+   "version": "1.2.57-0095",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.56/entracte-armv8-1.2.56-0094.spk",
-   "size": 106414080,
-   "md5": "90c03b795229eb635f0904530883f7d8",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.57/entracte-armv8-1.2.57-0095.spk",
+   "size": 106424320,
+   "md5": "ac51f9900741f8c61682449cba4c4238",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Le nouveau son de démarrage remplace bien l'ancien sur les appareils déjà installés",
+   "changelog": "Touche d'avance maintenue : la barre et l'heure suivent jusqu'à ce qu'on lâche\n Pages et listes trois fois plus rapides à s'afficher sur télévision\n Mes préférences rejoint votre page dans « Dossiers et utilisateurs »\n La barre de navigation du téléphone ne reste plus affichée sur les vidéos",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
