@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.58-0096",
+   "version": "1.2.59-0097",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.58/entracte-armv8-1.2.58-0096.spk",
-   "size": 106424320,
-   "md5": "b42f9e334d93ddffd9d824796e192b1d",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.59/entracte-armv8-1.2.59-0097.spk",
+   "size": 106434560,
+   "md5": "f3811d428468677e1ed00936a493b99e",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Touche avancer ou reculer maintenue : de plus en plus vite, avec l'heure visée en grand, et le film repart là où on lâche",
+   "changelog": "Bouton « Depuis le début » dans le lecteur et sur l'accueil",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
