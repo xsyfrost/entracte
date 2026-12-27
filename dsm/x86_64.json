@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.57-0095",
+   "version": "1.2.58-0096",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.57/entracte-x86_64-1.2.57-0095.spk",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.58/entracte-x86_64-1.2.58-0096.spk",
    "size": 139694080,
-   "md5": "cec7b8a9db635d0b8c124162b0d0af2d",
+   "md5": "98b8c0492f389141785fefb8cca9250c",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Touche d'avance maintenue : la barre et l'heure suivent jusqu'à ce qu'on lâche\n Pages et listes trois fois plus rapides à s'afficher sur télévision\n Mes préférences rejoint votre page dans « Dossiers et utilisateurs »\n La barre de navigation du téléphone ne reste plus affichée sur les vidéos",
+   "changelog": "Touche avancer ou reculer maintenue : de plus en plus vite, avec l'heure visée en grand, et le film repart là où on lâche",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
