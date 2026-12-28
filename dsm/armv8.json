@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.65-0103",
+   "version": "1.2.66-0104",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.65/entracte-armv8-1.2.65-0103.spk",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.66/entracte-armv8-1.2.66-0104.spk",
    "size": 106465280,
-   "md5": "462c86e5be9c5f3162b426c3c3269f13",
+   "md5": "9026daa65fef30991ad3d8acc3978a62",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Le générique de fin est trouvé beaucoup plus précisément, surtout pour les films\nUn titre compte comme vu dès le début du générique, et MyEpisodes le reçoit à ce moment-là\nL'épisode suivant est proposé au bon moment\nTheIntroDB, base publique gratuite, aide à trouver ce moment (à couper dans Réglages, APIs)",
+   "changelog": "Changer de profil ressort en violet dans le menu",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
