@@ -203,7 +203,12 @@ Les boutons **Langue** et **Qualité** servent à trier la liste, par exemple po
 
 ## Relier MyEpisodes
 
-Facultatif. Si vous suivez vos séries sur [MyEpisodes](https://www.myepisodes.com/), Entracte garde les deux d'accord : un épisode vu dans Entracte est coché sur MyEpisodes, et un épisode coché là-bas devient vu ici. Chaque profil relie son propre compte ; les invités ne sont pas concernés.
+Facultatif. Si vous suivez vos séries sur [MyEpisodes](https://www.myepisodes.com/), Entracte garde les deux d'accord : un épisode vu dans Entracte est coché sur MyEpisodes, et un épisode coché là-bas devient vu ici. Les personnes externes (invités) ne sont jamais concernées.
+
+L'administrateur choisit pour tout le NAS, dans **Réglages**, onglet **APIs**, bloc **MyEpisodes** :
+
+- **Un compte par personne** (au départ) : chacun relie le sien, s'il le veut, et garde ses propres épisodes vus.
+- **Un compte pour la maison** : une seule clé, donnée par l'administrateur. Un épisode vu par l'un est vu pour toute la maison, y compris ce qui a été vu avant. Les épisodes ainsi réunis le restent, même si vous revenez plus tard à un compte par personne.
 
 1. Connectez-vous à MyEpisodes, puis ouvrez la page des **[clés d'API](https://www.myepisodes.com/account/apikeys/)**.
 2. Créez une clé avec les droits **read et write** (lecture et écriture). Avec la lecture seule, Entracte refuse la clé : il ne pourrait pas cocher vos épisodes.
