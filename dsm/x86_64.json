@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.67-0105",
+   "version": "1.2.68-0106",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.67/entracte-x86_64-1.2.67-0105.spk",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.68/entracte-x86_64-1.2.68-0106.spk",
    "size": 139735040,
-   "md5": "95b3fa3c3facbd3e18eb8d821cfcb71e",
+   "md5": "05645b43f4c747b6a6e891ae05b0dad8",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Interface plus sobre : menu du profil, Réglages et dossiers\nNouvelles icônes partout, les mêmes dans l'application et sur le site",
+   "changelog": "Accès hors de la maison réparé après un changement de profil : il se remet en place tout seul en ouvrant l'appli à la maison\nChanger de profil se fait à la maison, pour ne pas perdre l'accès dehors",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
