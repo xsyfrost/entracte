@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.66-0104",
+   "version": "1.2.67-0105",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.66/entracte-armv8-1.2.66-0104.spk",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.67/entracte-armv8-1.2.67-0105.spk",
    "size": 106465280,
-   "md5": "9026daa65fef30991ad3d8acc3978a62",
+   "md5": "b264bde1ce1d658d71cb8470d9f45e8c",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Changer de profil ressort en violet dans le menu",
+   "changelog": "Interface plus sobre : menu du profil, Réglages et dossiers\nNouvelles icônes partout, les mêmes dans l'application et sur le site",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
