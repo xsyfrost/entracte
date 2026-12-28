@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.63-0101",
+   "version": "1.2.64-0102",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.63/entracte-x86_64-1.2.63-0101.spk",
-   "size": 139704320,
-   "md5": "205035f5985e7bba35362d1eaf2e4c22",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.64/entracte-x86_64-1.2.64-0102.spk",
+   "size": 139724800,
+   "md5": "550001dfa91d5fe79e702d51258e851a",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Images de l'avance rapide bien plus nettes (elles se refont en tâche de fond, les anciennes servent en attendant)\n Sur une connexion lente, ces images ne se téléchargent plus plusieurs fois",
+   "changelog": "MyEpisodes : l'administrateur choisit un compte pour toute la maison (épisodes vus partagés, y compris ceux d'avant) ou un compte par personne\n Les personnes externes n'y participent jamais",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
