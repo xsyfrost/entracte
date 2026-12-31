@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.77-0115",
+   "version": "1.2.78-0116",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.77/entracte-armv8-1.2.77-0115.spk",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.78/entracte-armv8-1.2.78-0116.spk",
    "size": 106608640,
-   "md5": "e47c883ccc325876e0898b26fcfce4f2",
+   "md5": "520d51a4dbc21f6f102c8fde8e49b48f",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Lecteur : la flèche de retour répond tout de suite, même touchée plusieurs fois\n fenêtre Regarder : « Ici » en violet, plus visible que les télés",
+   "changelog": "Regarder : une télé ou un Chromecast qu'on vient de brancher apparaît tout seul dans la liste, en quelques secondes",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
