@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.73-0111",
+   "version": "1.2.74-0112",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.73/entracte-x86_64-1.2.73-0111.spk",
-   "size": 139806720,
-   "md5": "bea26471d15876e60506255f7937cf16",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.74/entracte-x86_64-1.2.74-0112.spk",
+   "size": 139816960,
+   "md5": "463999d9606c127a1798b52d4f83a063",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Envoyer sur la télé : le volume va au-delà du maximum de la télé, dans une zone orange où le son du film est amplifié\n Envoyer sur la télé : le curseur du volume ne recule plus tout seul\n Envoyer sur la télé : les vidéos au son trop faible sont remontées automatiquement, en stéréo comme en 5.1",
+   "changelog": "Envoyer sur la télé : le volume agit vraiment de 1 à 100 % sur la SHIELD\n Envoyer sur la télé : les touches de volume du téléphone règlent la télé dans toute l'appli\n Envoyer sur la télé : l'écran du téléphone reste allumé tant qu'un film passe",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
