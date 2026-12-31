@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.76-0114",
+   "version": "1.2.77-0115",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.76/entracte-armv8-1.2.76-0114.spk",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.77/entracte-armv8-1.2.77-0115.spk",
    "size": 106608640,
-   "md5": "b66ab9a6d58ebd524c37cab847a78546",
+   "md5": "e47c883ccc325876e0898b26fcfce4f2",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Seedbox : ouverte ou non à chaque personne, comme C411\n choix du dossier à chaque film pris sur la seedbox\n un film rangé chez quelqu'un d'autre peut être pris aussi",
+   "changelog": "Lecteur : la flèche de retour répond tout de suite, même touchée plusieurs fois\n fenêtre Regarder : « Ici » en violet, plus visible que les télés",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
