@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.68-0106",
+   "version": "1.2.69-0107",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.68/entracte-armv8-1.2.68-0106.spk",
-   "size": 106465280,
-   "md5": "90bee3e3f5d9e49e120df1602fee4df3",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.69/entracte-armv8-1.2.69-0107.spk",
+   "size": 106670080,
+   "md5": "6507a27f8990873236c921ed9697df9c",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Accès hors de la maison réparé après un changement de profil : il se remet en place tout seul en ouvrant l'appli à la maison\nChanger de profil se fait à la maison, pour ne pas perdre l'accès dehors",
+   "changelog": "Téléchargements : un seul suivi, le même sur le site et dans l'application, avec les quatre étapes, le pourcentage et le détail de chaque titre\n C411 : la progression s'affiche sous le résultat envoyé, et chacun peut relancer ou retirer ses propres envois\n Site : bouton Télécharger sur les films et les épisodes\n Envoyer sur la télé (Chromecast), depuis le téléphone ou le site : première version\n Changer de profil fonctionne aussi hors de la maison, sur un appareil autorisé\n Un seul chargement, plus sobre, partout\n Android : la barre du bas est cachée dans toute l'application",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
