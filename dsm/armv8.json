@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.71-0109",
+   "version": "1.2.72-0110",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.71/entracte-armv8-1.2.71-0109.spk",
-   "size": 106690560,
-   "md5": "a20f15b75e6dcfcf634081d0828b7c59",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.72/entracte-armv8-1.2.72-0110.spk",
+   "size": 106577920,
+   "md5": "aa2aef351663d2facd0e896207e3bc7d",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Envoyer sur la télé : démarrage bien plus rapide, l'attente de 40 secondes a disparu\n Envoyer sur la télé : une barre montre chaque étape du lancement, et une conversion est annoncée quand elle est indispensable\n Envoyer sur la télé : le volume affiché suit celui demandé, le son 5.1 est adapté sans toucher à l'image, les films 4K larges passent sur un Chromecast 1080p\n Téléphone : le profil reste toujours visible en haut, les icônes qui ne tiennent pas passent dans son menu\n Les vidéos dont la première piste image est vide se lisent",
+   "changelog": "Reprendre, Lecture : si une télé est trouvée, on choisit où regarder, cet appareil ou la télé\n Envoyer sur la télé : le son des films en 5.1 est nettement plus fort\n Envoyer sur la télé : le volume suit le doigt et reste où on l'a mis, et les touches de volume du téléphone règlent la télé",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
