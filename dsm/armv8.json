@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.75-0113",
+   "version": "1.2.76-0114",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.75/entracte-armv8-1.2.75-0113.spk",
-   "size": 106598400,
-   "md5": "ecdb431c46a8d7228467a0eca8b64b43",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.76/entracte-armv8-1.2.76-0114.spk",
+   "size": 106608640,
+   "md5": "b66ab9a6d58ebd524c37cab847a78546",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Épisodes plus lisibles sur téléphone : le titre a sa ligne, le résumé prend toute la largeur\n bouton « Regarder » sous chaque épisode, ici ou sur la télé détectée\n recherche C411 : chaque titre une seule fois, avec ses versions en dessous",
+   "changelog": "Seedbox : ouverte ou non à chaque personne, comme C411\n choix du dossier à chaque film pris sur la seedbox\n un film rangé chez quelqu'un d'autre peut être pris aussi",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
