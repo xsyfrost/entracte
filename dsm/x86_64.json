@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.87-0125",
+   "version": "1.2.88-0126",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.87/entracte-x86_64-1.2.87-0125.spk",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.88/entracte-x86_64-1.2.88-0126.spk",
    "size": 139991040,
-   "md5": "7b85cb74556b6fd88b854c8182f053d8",
+   "md5": "b00ad3deaf58520f9f056f60e8dd8d11",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Téléphone : l'image est redemandée quand on revient dans la vidéo, contre l'écran noir\n Luminosité : monte plus haut, et le curseur du téléphone marche de nouveau\n Signe pause et barre de luminosité en violet",
+   "changelog": "Luminosité : elle suit le doigt et ne retombe plus",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
