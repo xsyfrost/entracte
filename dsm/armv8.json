@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.78-0116",
+   "version": "1.2.79-0117",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.78/entracte-armv8-1.2.78-0116.spk",
-   "size": 106608640,
-   "md5": "520d51a4dbc21f6f102c8fde8e49b48f",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.79/entracte-armv8-1.2.79-0117.spk",
+   "size": 106618880,
+   "md5": "1e135d21da33f7b2f66bd72d06e0bb91",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Regarder : une télé ou un Chromecast qu'on vient de brancher apparaît tout seul dans la liste, en quelques secondes",
+   "changelog": "Envoi sur la télé : connexion plus solide quand le NAS a un VPN, deux cartes réseau ou un routeur qui relaie\n si une télé ne répond pas, la raison est affichée\n le rapport de diagnostic teste chaque télé",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
