@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.85-0123",
+   "version": "1.2.86-0124",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.85/entracte-armv8-1.2.85-0123.spk",
-   "size": 106762240,
-   "md5": "7d99e652717967aea170222a7d4b4352",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.86/entracte-armv8-1.2.86-0124.spk",
+   "size": 106772480,
+   "md5": "8a5d0ec1be4d1f9d9261d3d871e9e134",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Avance rapide : les images gardent le bon format du film",
+   "changelog": "Téléphone : un petit signe pause ou lecture à chaque appui\n Téléphone : la luminosité se règle en glissant le doigt sur la gauche de la vidéo",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
