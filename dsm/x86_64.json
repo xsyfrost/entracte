@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.82-0120",
+   "version": "1.2.83-0121",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.82/entracte-x86_64-1.2.82-0120.spk",
-   "size": 139980800,
-   "md5": "6a9977b8640dc986d723c1f6d2e537f1",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.83/entracte-x86_64-1.2.83-0121.spk",
+   "size": 139991040,
+   "md5": "3e20e9bf8e2e3ab3c14015671f3d7df6",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Ce soir : une page par titre, avec le résumé, les acteurs et Télécharger\n La bande-annonce se regarde dans Entracte\n Sa propre photo comme avatar, depuis le téléphone ou le site\n Regarder un film pendant que le NAS le copie\n Télécharger : permis par défaut à tous les profils de la maison\n C411 : les dessins animés sont enfin trouvés",
+   "changelog": "Un titre demandé se montre tout de suite sur l'accueil et dans sa catégorie, grisé, avec une petite barre\n Il reprend ses couleurs et s'ouvre dès qu'on peut le regarder\n Nouvelle rangée Ajoutés récemment, à la place de En cours",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
