@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.80-0118",
+   "version": "1.2.81-0119",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.80/entracte-x86_64-1.2.80-0118.spk",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.81/entracte-x86_64-1.2.81-0119.spk",
    "size": 139837440,
-   "md5": "9d9847c52246661942763a3cabeb72f8",
+   "md5": "8bacce37d202d9b0403b5cf1222e8d27",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Téléphone : un seul retour quitte la vidéo\n la fiche garde sa flèche quand le téléphone est couché\n en pause, les commandes du lecteur s'effacent après 10 secondes",
+   "changelog": "Ajouter quelqu'un à la télécommande : les boutons et les avatars restent visibles\n Deux rangées d'avatars Disney, dont Pocahontas\n Le nom choisi pour la page Ce soir s'affiche aussi en titre",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
