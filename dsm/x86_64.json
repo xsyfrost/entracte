@@ -2,18 +2,18 @@
  "packages": [
   {
    "package": "entracte",
-   "version": "1.2.83-0121",
+   "version": "1.2.84-0122",
    "dname": "Entracte",
    "desc": "Vos films et séries, à la maison et en déplacement.",
-   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.83/entracte-x86_64-1.2.83-0121.spk",
+   "link": "https://github.com/xsyfrost/entracte/releases/download/v1.2.84/entracte-x86_64-1.2.84-0122.spk",
    "size": 139991040,
-   "md5": "3e20e9bf8e2e3ab3c14015671f3d7df6",
+   "md5": "08fcf0debbd45f0f3b08e6cde160fe41",
    "thumbnail": [
     "https://xsyfrost.github.io/entracte/dsm/icon-72.png",
     "https://xsyfrost.github.io/entracte/dsm/icon-256.png"
    ],
    "snapshot": [],
-   "changelog": "Un titre demandé se montre tout de suite sur l'accueil et dans sa catégorie, grisé, avec une petite barre\n Il reprend ses couleurs et s'ouvre dès qu'on peut le regarder\n Nouvelle rangée Ajoutés récemment, à la place de En cours",
+   "changelog": "Téléphone : un appui sur la vidéo met en pause, un autre relance la lecture",
    "maintainer": "Entracte",
    "maintainer_url": "https://github.com/xsyfrost/entracte",
    "distributor": "",
